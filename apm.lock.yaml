@@ -1,6 +1,6 @@
 lockfile_version: '4'
-generated_at: '2026-11-26T13:21:12.418688+00:00'
-apm_version: 0.39.0
+generated_at: '2026-12-03T13:15:36.721431+00:00'
+apm_version: 0.39.4
 manifest_targets:
 - claude
 - codex
@@ -388,8 +388,8 @@ dependencies:
 - repo_url: antonbabenko/agent-plugins
   name: code-intelligence
   host: github.com
-  resolved_commit: 56af4185464c995b9abfc6b9a486933abae30cfd
-  resolved_ref: 56af4185464c995b9abfc6b9a486933abae30cfd
+  resolved_commit: 4bbf1e4a0811b9e2cc5dca84db16321c44d3b8ad
+  resolved_ref: 4bbf1e4a0811b9e2cc5dca84db16321c44d3b8ad
   version: unknown
   virtual_path: plugins/code-intelligence/skills/code-intelligence
   is_virtual: true
@@ -511,8 +511,8 @@ dependencies:
 - repo_url: jeffallan/claude-skills
   name: architecture-designer
   host: github.com
-  resolved_commit: d98d06edb54c25cfb94017c0ef830342a34a43ba
-  resolved_ref: d98d06edb54c25cfb94017c0ef830342a34a43ba
+  resolved_commit: 111c923e6f2dd4ce293265af55662f1c36deb823
+  resolved_ref: 111c923e6f2dd4ce293265af55662f1c36deb823
   version: unknown
   virtual_path: plugin/skills/architecture-designer
   is_virtual: true
@@ -557,8 +557,8 @@ dependencies:
 - repo_url: jeffallan/claude-skills
   name: cli-developer
   host: github.com
-  resolved_commit: d98d06edb54c25cfb94017c0ef830342a34a43ba
-  resolved_ref: d98d06edb54c25cfb94017c0ef830342a34a43ba
+  resolved_commit: 111c923e6f2dd4ce293265af55662f1c36deb823
+  resolved_ref: 111c923e6f2dd4ce293265af55662f1c36deb823
   version: unknown
   virtual_path: plugin/skills/cli-developer
   is_virtual: true
@@ -603,8 +603,8 @@ dependencies:
 - repo_url: jeffallan/claude-skills
   name: code-reviewer
   host: github.com
-  resolved_commit: d98d06edb54c25cfb94017c0ef830342a34a43ba
-  resolved_ref: d98d06edb54c25cfb94017c0ef830342a34a43ba
+  resolved_commit: 111c923e6f2dd4ce293265af55662f1c36deb823
+  resolved_ref: 111c923e6f2dd4ce293265af55662f1c36deb823
   version: unknown
   virtual_path: plugin/skills/code-reviewer
   is_virtual: true
@@ -653,8 +653,8 @@ dependencies:
 - repo_url: jeffallan/claude-skills
   name: devops-engineer
   host: github.com
-  resolved_commit: d98d06edb54c25cfb94017c0ef830342a34a43ba
-  resolved_ref: d98d06edb54c25cfb94017c0ef830342a34a43ba
+  resolved_commit: 111c923e6f2dd4ce293265af55662f1c36deb823
+  resolved_ref: 111c923e6f2dd4ce293265af55662f1c36deb823
   version: unknown
   virtual_path: plugin/skills/devops-engineer
   is_virtual: true
@@ -715,8 +715,8 @@ dependencies:
 - repo_url: jeffallan/claude-skills
   name: golang-pro
   host: github.com
-  resolved_commit: d98d06edb54c25cfb94017c0ef830342a34a43ba
-  resolved_ref: d98d06edb54c25cfb94017c0ef830342a34a43ba
+  resolved_commit: 111c923e6f2dd4ce293265af55662f1c36deb823
+  resolved_ref: 111c923e6f2dd4ce293265af55662f1c36deb823
   version: unknown
   virtual_path: plugin/skills/golang-pro
   is_virtual: true
@@ -740,20 +740,20 @@ dependencies:
   - .claude/skills/golang-pro/references/testing.md
   deployed_file_hashes:
     .agents/skills/golang-pro/LICENSE: sha256:06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241
-    .agents/skills/golang-pro/SKILL.md: sha256:056e7141e481d24656202c80ca1c86c6f971b663d594dbfef17bb6e1faabdca2
-    .agents/skills/golang-pro/references/concurrency.md: sha256:2f19694806d4db4c94ec0a2e48734426d20834dba3da7a6ec2e5a9fc628df078
-    .agents/skills/golang-pro/references/generics.md: sha256:366d9303f68fa19258a19ed4fa9bb801dd9a01c8ee562fba440013f05957d2e2
-    .agents/skills/golang-pro/references/interfaces.md: sha256:0cc55637ddfc76136631293676482c3da6416f0109ff53703ba2f0e57d8c8322
-    .agents/skills/golang-pro/references/project-structure.md: sha256:dcc0e9e4a19ee769ff7dcef26ae600982206354e0edea09b266b4b3b54a75e75
-    .agents/skills/golang-pro/references/testing.md: sha256:bbcddfc32d216711d5da60d437021d2c17bc417f5508b18a6bc4721325b575b8
+    .agents/skills/golang-pro/SKILL.md: sha256:01cc3b619a7dfa55faf3e7cb8c8133560098355374e47edd645e219670512baa
+    .agents/skills/golang-pro/references/concurrency.md: sha256:bcfd97d835ff45a596a34410937c70cd58cb5444387d3bc302ec6af8966c7bc1
+    .agents/skills/golang-pro/references/generics.md: sha256:7bbb0508cd7dfb606b5dd583c0a20b805566e7767811bf48b090c035c48baa88
+    .agents/skills/golang-pro/references/interfaces.md: sha256:5c5e0e7bbc0291298b1f264625fd25c4e31a474b66f4f66237362a0846183d09
+    .agents/skills/golang-pro/references/project-structure.md: sha256:ac59bb81250995ab9fc4023339a8dabafd711bd2e22bb3723ffa854592a6a626
+    .agents/skills/golang-pro/references/testing.md: sha256:98d345afcbf3561df1f07d2ce5750a129c2343207d7cb30a722d5b9050de4eb8
     .claude/skills/golang-pro/LICENSE: sha256:06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241
-    .claude/skills/golang-pro/SKILL.md: sha256:056e7141e481d24656202c80ca1c86c6f971b663d594dbfef17bb6e1faabdca2
-    .claude/skills/golang-pro/references/concurrency.md: sha256:2f19694806d4db4c94ec0a2e48734426d20834dba3da7a6ec2e5a9fc628df078
-    .claude/skills/golang-pro/references/generics.md: sha256:366d9303f68fa19258a19ed4fa9bb801dd9a01c8ee562fba440013f05957d2e2
-    .claude/skills/golang-pro/references/interfaces.md: sha256:0cc55637ddfc76136631293676482c3da6416f0109ff53703ba2f0e57d8c8322
-    .claude/skills/golang-pro/references/project-structure.md: sha256:dcc0e9e4a19ee769ff7dcef26ae600982206354e0edea09b266b4b3b54a75e75
-    .claude/skills/golang-pro/references/testing.md: sha256:bbcddfc32d216711d5da60d437021d2c17bc417f5508b18a6bc4721325b575b8
-  content_hash: sha256:1d6ee15297051e2b3d5cb109435db2e5a64cfa3c3d86b6e5ce71809c15578c39
+    .claude/skills/golang-pro/SKILL.md: sha256:01cc3b619a7dfa55faf3e7cb8c8133560098355374e47edd645e219670512baa
+    .claude/skills/golang-pro/references/concurrency.md: sha256:bcfd97d835ff45a596a34410937c70cd58cb5444387d3bc302ec6af8966c7bc1
+    .claude/skills/golang-pro/references/generics.md: sha256:7bbb0508cd7dfb606b5dd583c0a20b805566e7767811bf48b090c035c48baa88
+    .claude/skills/golang-pro/references/interfaces.md: sha256:5c5e0e7bbc0291298b1f264625fd25c4e31a474b66f4f66237362a0846183d09
+    .claude/skills/golang-pro/references/project-structure.md: sha256:ac59bb81250995ab9fc4023339a8dabafd711bd2e22bb3723ffa854592a6a626
+    .claude/skills/golang-pro/references/testing.md: sha256:98d345afcbf3561df1f07d2ce5750a129c2343207d7cb30a722d5b9050de4eb8
+  content_hash: sha256:0d640b7d1d1a13a9dcf7cbbbfd8356c0b4335886e9cc5aeec4d4ebb082c0e222
   carried_licenses:
   - path: LICENSE
     source: plugin/LICENSE
@@ -761,8 +761,8 @@ dependencies:
 - repo_url: mattpocock/skills
   name: grill-me
   host: github.com
-  resolved_commit: 6f7f7831a625f040a8e06a0e7954826b87ce775a
-  resolved_ref: 6f7f7831a625f040a8e06a0e7954826b87ce775a
+  resolved_commit: 793bb190af8077b579b3d0e1b6dcfc5f41c21f6f
+  resolved_ref: 793bb190af8077b579b3d0e1b6dcfc5f41c21f6f
   version: unknown
   virtual_path: skills/productivity/grill-me
   is_virtual: true
@@ -791,8 +791,8 @@ dependencies:
 - repo_url: mattpocock/skills
   name: grilling
   host: github.com
-  resolved_commit: 6f7f7831a625f040a8e06a0e7954826b87ce775a
-  resolved_ref: 6f7f7831a625f040a8e06a0e7954826b87ce775a
+  resolved_commit: 793bb190af8077b579b3d0e1b6dcfc5f41c21f6f
+  resolved_ref: 793bb190af8077b579b3d0e1b6dcfc5f41c21f6f
   version: unknown
   virtual_path: skills/productivity/grilling
   is_virtual: true
@@ -821,8 +821,8 @@ dependencies:
 - repo_url: netresearch/agent-rules-skill
   name: agent-rules
   host: github.com
-  resolved_commit: dee12f1dcc828d82c2427bb041f212081f065a43
-  resolved_ref: dee12f1dcc828d82c2427bb041f212081f065a43
+  resolved_commit: c67089fabf79e6378abaf38d14af9e7c19f3b5c1
+  resolved_ref: c67089fabf79e6378abaf38d14af9e7c19f3b5c1
   version: unknown
   virtual_path: skills/agent-rules
   is_virtual: true
@@ -830,7 +830,6 @@ dependencies:
   deployed_files:
   - .agents/skills/agent-rules
   - .agents/skills/agent-rules/AGENTS.md
-  - .agents/skills/agent-rules/CLAUDE.md
   - .agents/skills/agent-rules/SKILL.md
   - .agents/skills/agent-rules/assets/.markdownlint-cli2.jsonc
   - .agents/skills/agent-rules/assets/example-workflows/validate-agents.yml
@@ -1005,12 +1004,12 @@ dependencies:
   - .agents/skills/agent-rules/scripts/tests/test-symlink-write-boundary.sh
   - .agents/skills/agent-rules/scripts/tests/test-untrusted-git-config.sh
   - .agents/skills/agent-rules/scripts/tests/test-verification-sidecar.sh
+  - .agents/skills/agent-rules/scripts/tests/test-verify-commands-path.sh
   - .agents/skills/agent-rules/scripts/validate-structure.sh
   - .agents/skills/agent-rules/scripts/verify-commands.sh
   - .agents/skills/agent-rules/scripts/verify-content.sh
   - .claude/skills/agent-rules
   - .claude/skills/agent-rules/AGENTS.md
-  - .claude/skills/agent-rules/CLAUDE.md
   - .claude/skills/agent-rules/SKILL.md
   - .claude/skills/agent-rules/assets/.markdownlint-cli2.jsonc
   - .claude/skills/agent-rules/assets/example-workflows/validate-agents.yml
@@ -1185,13 +1184,13 @@ dependencies:
   - .claude/skills/agent-rules/scripts/tests/test-symlink-write-boundary.sh
   - .claude/skills/agent-rules/scripts/tests/test-untrusted-git-config.sh
   - .claude/skills/agent-rules/scripts/tests/test-verification-sidecar.sh
+  - .claude/skills/agent-rules/scripts/tests/test-verify-commands-path.sh
   - .claude/skills/agent-rules/scripts/validate-structure.sh
   - .claude/skills/agent-rules/scripts/verify-commands.sh
   - .claude/skills/agent-rules/scripts/verify-content.sh
   deployed_file_hashes:
     .agents/skills/agent-rules/AGENTS.md: sha256:69ed3f9b031510f67b7d3431b9d9dceb72e781cc5da244046f82ab67f6e1b487
-    .agents/skills/agent-rules/CLAUDE.md: sha256:69ed3f9b031510f67b7d3431b9d9dceb72e781cc5da244046f82ab67f6e1b487
-    .agents/skills/agent-rules/SKILL.md: sha256:a10291b213c3091da39cae160f27cd10cbfe5325cc65bfc8ab048e3a62839de9
+    .agents/skills/agent-rules/SKILL.md: sha256:837f5a422f005eda537409d7833d0e9bb4f95d613283ca2b3cc989fb9ae241f3
     .agents/skills/agent-rules/assets/.markdownlint-cli2.jsonc: sha256:3a6e592a3a1167f84278da0024eb9ac81a7a825c5f502ce813732451b2dda3d1
     .agents/skills/agent-rules/assets/example-workflows/validate-agents.yml: sha256:1b2f8c4d026e3177c2db9dd56e16a1b5531f8d376e2102abb09c18802e2ef746
     .agents/skills/agent-rules/assets/root-thin.md: sha256:fe89470013e53078415d5637ceec0616399081e9309ac5c892631d6c8245b0ed
@@ -1221,10 +1220,10 @@ dependencies:
     .agents/skills/agent-rules/assets/scoped/typo3-extension.md: sha256:92fb670680902a1ffa21c177e5c1f92f4f084f887f1c2a134ac90dd7235a4689
     .agents/skills/agent-rules/assets/scoped/typo3-project.md: sha256:d48c9317424ea539ddff122aab1b306fd05f303adc194e0b985f8096cc6dac32
     .agents/skills/agent-rules/assets/scoped/typo3-testing.md: sha256:45bfc92690affc6d28ff28c0ad13be6ace7719e5af084821405fae82cd67a62a
-    .agents/skills/agent-rules/checkpoints.yaml: sha256:eb3ca9cc8e44a7cdef6f96be0f653adf8248c1fcfdf08d01ed1449d1be834bc6
-    .agents/skills/agent-rules/evals/evals.json: sha256:c0714261c444c9101ed518cec87b30d12092c22e903090e40dc0cab8f5947e73
+    .agents/skills/agent-rules/checkpoints.yaml: sha256:d9ba8d58eabb38a3437aa40084bb2d58c394f837e031806cdd14c85efc9e6590
+    .agents/skills/agent-rules/evals/evals.json: sha256:b3feb805ff6788985edabc6454e332fc99e0ae276531e797b85d5c0ccd8aba41
     .agents/skills/agent-rules/references/ai-contribution-guidelines.md: sha256:6dbff4e0a489d6164a3ed471d46f161f1855f3310bc45f277aeb3c5e821bb072
-    .agents/skills/agent-rules/references/ai-tool-compatibility.md: sha256:1cd1bbd92c14fdf72dfd2752c08f9d663f2642f6387b2e193b268e6008aefe9d
+    .agents/skills/agent-rules/references/ai-tool-compatibility.md: sha256:97fde6cc3797e5273315ec30e63fd12c738ba6284c913116393ded47e0b3b2bd
     .agents/skills/agent-rules/references/directory-coverage.md: sha256:e02da36e1160dcbd7e94f27329e746e0375d9085d54e684e088d50ca5dc33603
     .agents/skills/agent-rules/references/examples/coding-agent-cli/AGENTS.md: sha256:6c3b82585230b92061417b8e3dcfcfe58ef6808314ab36c2ba1412cddeaf3584
     .agents/skills/agent-rules/references/examples/coding-agent-cli/go.mod: sha256:c4f3207e7d8fce069f1ed96214910d06135cf31075969b514efe7c09620807a3
@@ -1313,11 +1312,11 @@ dependencies:
     .agents/skills/agent-rules/references/examples/t3x-rte-ckeditor-image/Classes-AGENTS.md: sha256:18c70510d702bdb19f0635cf56b7fd1d43f33b261195c08a076bda7cdb6e47ef
     .agents/skills/agent-rules/references/examples/t3x-rte-ckeditor-image/composer.json: sha256:d88fa6640355e9aa4d006bfadb54d897833b926868ce7007bbac01cf405f2d7f
     .agents/skills/agent-rules/references/feedback-memory-schema.md: sha256:680ef4a20e26d1bad4512ee99af8d9e1163e3ff4d76ed99461285e97dbab6a79
-    .agents/skills/agent-rules/references/fleet-sync-sweep.md: sha256:b5d90d0de391431bbf17cd5299def22f65809adc994edb9be9682740ea4925c3
+    .agents/skills/agent-rules/references/fleet-sync-sweep.md: sha256:a9d49de2e295ae5ff8173a4f6bb2c5a556f16ed1d54df3ac0314ea7681ae2a45
     .agents/skills/agent-rules/references/git-hooks-setup.md: sha256:81279d0f0fff8ef0c4c02736c33a30e2e4d750b17905524cd0ec7add8774fbc8
     .agents/skills/agent-rules/references/output-structure.md: sha256:125eac6a2a0cd01d60342fcd02e942c50c9fc275e9d8dccb74f377ed289bbdeb
-    .agents/skills/agent-rules/references/quality-rubric.md: sha256:3dff922647f8910be2e582a5b7cc12d8c71af52bf468923d2b44a3014138a76e
-    .agents/skills/agent-rules/references/scripts-guide.md: sha256:fbbea9f9591435643d55c3450612f696aceb6332e23e8134fc03f2c67042e604
+    .agents/skills/agent-rules/references/quality-rubric.md: sha256:5b5d976ba31c81ecfaaa3d84b31efa077f49c387e56ae35f270dac52e032cd92
+    .agents/skills/agent-rules/references/scripts-guide.md: sha256:03a48a632c033592da7d6ca3d8c276693a7a7ee9044175e1f71719df8710a214
     .agents/skills/agent-rules/references/verification-guide.md: sha256:2bb752e67e68ac83f8d7f8ba939388a992c67d71c6e8533750bcd959a41ed7d0
     .agents/skills/agent-rules/scripts/analyze-git-history.sh: sha256:af31c9c0816150dd64c02f9e9f1d8e7f61a5c2a55d3d1c4fabb02adcb7ea9931
     .agents/skills/agent-rules/scripts/check-freshness.sh: sha256:9f5531e152f1ca6b4c3587c6c74e6bc50df99b028994ff32c227c504dce76282
@@ -1338,7 +1337,7 @@ dependencies:
     .agents/skills/agent-rules/scripts/extract-ide-settings.sh: sha256:5a58e2edd9d663f02beea5014b64f6ff0361eda483f8c4e365d3614e7dc9899c
     .agents/skills/agent-rules/scripts/extract-platform-files.sh: sha256:15f43771e032996ef030f90f85b7d3444c969dd2be5855c0ffa5d4f7f7a316ce
     .agents/skills/agent-rules/scripts/extract-quality-configs.sh: sha256:c23bd54b4216b380627e8ca3c1a8e962227f9f9333b91748c82879c377945b9a
-    .agents/skills/agent-rules/scripts/generate-agents.sh: sha256:7963b1917d91be1ee2843ed76b9360898c7276928e3c44c84f472efb4bc64b7a
+    .agents/skills/agent-rules/scripts/generate-agents.sh: sha256:9807e2c290458ad1eee8cd9c0eb89a09588884c8a661157082fb379a09f2fcc3
     .agents/skills/agent-rules/scripts/generate-file-map.sh: sha256:a13f9197e8e7f805421b615c6dc4a212e4915914444a6f2184cbd91c42eb6909
     .agents/skills/agent-rules/scripts/lib/config-root.sh: sha256:51e9b61a3f4e301c8ccf4256db7ced476ebb8ea8b2465c0193748a1bd6033caf
     .agents/skills/agent-rules/scripts/lib/git.sh: sha256:8730c27d9b5604dee18e89163b0d7e945fe309acf9f214d3f636a168e0aebd27
@@ -1348,29 +1347,29 @@ dependencies:
     .agents/skills/agent-rules/scripts/tests/test-agents-file-write-boundary.sh: sha256:4ac1778cd7f3a0ffec2a8d6ad52aff409b4b0054c29c867699b7c273e3717ee1
     .agents/skills/agent-rules/scripts/tests/test-agents-scan-dependency-trees.sh: sha256:02dfebab8b48e19a06940e55d5ecc929c843b08150f987a90378ad85e4ed3dd7
     .agents/skills/agent-rules/scripts/tests/test-changelog-rule.sh: sha256:26b2a6ce97070051820cce326931ce1ee31266a1ad57b2f1cfb1d3aad719088d
-    .agents/skills/agent-rules/scripts/tests/test-claude-import-file.sh: sha256:741e069a5ce9e1b198974b2be6a7c985e5e353c7f82dd579bc1608d81d6d8dd9
+    .agents/skills/agent-rules/scripts/tests/test-claude-import-file.sh: sha256:59b7d33444d16f4a67de700f8a03249e3482b9cb4535dd40e9641a36df8d31ca
     .agents/skills/agent-rules/scripts/tests/test-command-allowlist.sh: sha256:e7d2840376d2b577898430f3cc9d71bb007116eb6f7c762617f13a72dc4be7bb
-    .agents/skills/agent-rules/scripts/tests/test-dependency-tree-exclusion.sh: sha256:279a12c2f8cbde6f25d6cc784df5741cd024a7a40551a8207e856495d25bb8d9
+    .agents/skills/agent-rules/scripts/tests/test-dependency-tree-exclusion.sh: sha256:69a95ea5f16f0f80143ceb21f98aabddfbcb3dff0fc357fa70b110a15b6e26a7
     .agents/skills/agent-rules/scripts/tests/test-extract-commands-real-scripts.sh: sha256:8fb0f63a28ffd0a9f7dc92e15031bbf3f83d39bc476dd02c9a6003bcc9a9bb7a
     .agents/skills/agent-rules/scripts/tests/test-extract-github-settings.sh: sha256:c6ea9eb8e69fe798782d9027304da74b89569708dc14c63cab7510aa21e9c743
     .agents/skills/agent-rules/scripts/tests/test-git-history-counts.sh: sha256:d07f122790d348ac6e4ca58c89febb66614f3b2e4851dbc051c0f3049edd9b15
     .agents/skills/agent-rules/scripts/tests/test-golden-sample-file-names.sh: sha256:6d37646cefeb1e2e31d1f122c1353978ab01942f495f2fde228ee9547efc04eb
-    .agents/skills/agent-rules/scripts/tests/test-json-manifest.sh: sha256:bdfa093710b8a01bd8b8334daf49595239d3f44a8240a56e3d732aa061b02b5c
+    .agents/skills/agent-rules/scripts/tests/test-json-manifest.sh: sha256:13d354841600ab35420ce207e3a7d98a465338498e7958eb3b00ae8c729b95d0
     .agents/skills/agent-rules/scripts/tests/test-last-verified-opt-in.sh: sha256:0ce1266310892599216f4bebb3c159bd9342e6a305b8b9286e514be054d53248
     .agents/skills/agent-rules/scripts/tests/test-make-target-lookup.sh: sha256:c29c4cd5c219304dcf6b3f5583e1801584e962a9000eb7616f4d67ea6a2750e5
     .agents/skills/agent-rules/scripts/tests/test-merge-heuristic.sh: sha256:b8eee18159264bd0d978bfd104170f49a2bdf1ca9472dbac001f9771bf4f9a4f
     .agents/skills/agent-rules/scripts/tests/test-scope-index-heading.sh: sha256:d7c3c9a57b74a265f9f149fb92ce888b6f46240364a36511dc41382714ac9672
     .agents/skills/agent-rules/scripts/tests/test-scope-index-keeps-existing.sh: sha256:7e4210c413dec659db1ac258b4c09b727fe0cc25c308f423c4058ea185603c45
     .agents/skills/agent-rules/scripts/tests/test-smoke-clock-step.sh: sha256:6878ebc210a2fdbf26e043c630c72fa2c57a8199894d5ae7599d0b56375d39a1
-    .agents/skills/agent-rules/scripts/tests/test-symlink-write-boundary.sh: sha256:a674cd20423b5eceeda4eb4c54efb47370ca64411ac9d9120597c25eb491b9b7
+    .agents/skills/agent-rules/scripts/tests/test-symlink-write-boundary.sh: sha256:8826fba719631cc00b8e963791631254cf93704e93c2bb7c90d3356699706d89
     .agents/skills/agent-rules/scripts/tests/test-untrusted-git-config.sh: sha256:653f81b939e2947026b93e3693fb61de4c1827d8851f387d527b10b99f606b97
     .agents/skills/agent-rules/scripts/tests/test-verification-sidecar.sh: sha256:10c08cb5564735f5d0ec6b8bbbd17cd5de0b5d6fcb53853300c5d1138e929cda
-    .agents/skills/agent-rules/scripts/validate-structure.sh: sha256:ccfe7117b94f88eea867a2fd11e2bb3fa5ab8f8cc7c91bfc0f65d51f086bb3e2
-    .agents/skills/agent-rules/scripts/verify-commands.sh: sha256:55534d317d37c3a9261fea7fbcbd1406b0ef2636efaebb6e0de48c0814ed7277
+    .agents/skills/agent-rules/scripts/tests/test-verify-commands-path.sh: sha256:b7fbf0a275972c033d0aa813fc77f1c2da1c0104bf3d39cf915c5531a2f694f9
+    .agents/skills/agent-rules/scripts/validate-structure.sh: sha256:53ada132c45505b90eccad3cfcebe66420f2f599e9d971bf5a8c1e716357bdd8
+    .agents/skills/agent-rules/scripts/verify-commands.sh: sha256:09973833a2a615dfdfa235eae426125ab0b86d6a288e276a200a9522b61eb6f9
     .agents/skills/agent-rules/scripts/verify-content.sh: sha256:029aa53c25d5a7947388529ae3ef7e0aaf73ce391f89404783426279a8e5b9d0
     .claude/skills/agent-rules/AGENTS.md: sha256:69ed3f9b031510f67b7d3431b9d9dceb72e781cc5da244046f82ab67f6e1b487
-    .claude/skills/agent-rules/CLAUDE.md: sha256:69ed3f9b031510f67b7d3431b9d9dceb72e781cc5da244046f82ab67f6e1b487
-    .claude/skills/agent-rules/SKILL.md: sha256:a10291b213c3091da39cae160f27cd10cbfe5325cc65bfc8ab048e3a62839de9
+    .claude/skills/agent-rules/SKILL.md: sha256:837f5a422f005eda537409d7833d0e9bb4f95d613283ca2b3cc989fb9ae241f3
     .claude/skills/agent-rules/assets/.markdownlint-cli2.jsonc: sha256:3a6e592a3a1167f84278da0024eb9ac81a7a825c5f502ce813732451b2dda3d1
     .claude/skills/agent-rules/assets/example-workflows/validate-agents.yml: sha256:1b2f8c4d026e3177c2db9dd56e16a1b5531f8d376e2102abb09c18802e2ef746
     .claude/skills/agent-rules/assets/root-thin.md: sha256:fe89470013e53078415d5637ceec0616399081e9309ac5c892631d6c8245b0ed
@@ -1400,10 +1399,10 @@ dependencies:
     .claude/skills/agent-rules/assets/scoped/typo3-extension.md: sha256:92fb670680902a1ffa21c177e5c1f92f4f084f887f1c2a134ac90dd7235a4689
     .claude/skills/agent-rules/assets/scoped/typo3-project.md: sha256:d48c9317424ea539ddff122aab1b306fd05f303adc194e0b985f8096cc6dac32
     .claude/skills/agent-rules/assets/scoped/typo3-testing.md: sha256:45bfc92690affc6d28ff28c0ad13be6ace7719e5af084821405fae82cd67a62a
-    .claude/skills/agent-rules/checkpoints.yaml: sha256:eb3ca9cc8e44a7cdef6f96be0f653adf8248c1fcfdf08d01ed1449d1be834bc6
-    .claude/skills/agent-rules/evals/evals.json: sha256:c0714261c444c9101ed518cec87b30d12092c22e903090e40dc0cab8f5947e73
+    .claude/skills/agent-rules/checkpoints.yaml: sha256:d9ba8d58eabb38a3437aa40084bb2d58c394f837e031806cdd14c85efc9e6590
+    .claude/skills/agent-rules/evals/evals.json: sha256:b3feb805ff6788985edabc6454e332fc99e0ae276531e797b85d5c0ccd8aba41
     .claude/skills/agent-rules/references/ai-contribution-guidelines.md: sha256:6dbff4e0a489d6164a3ed471d46f161f1855f3310bc45f277aeb3c5e821bb072
-    .claude/skills/agent-rules/references/ai-tool-compatibility.md: sha256:1cd1bbd92c14fdf72dfd2752c08f9d663f2642f6387b2e193b268e6008aefe9d
+    .claude/skills/agent-rules/references/ai-tool-compatibility.md: sha256:97fde6cc3797e5273315ec30e63fd12c738ba6284c913116393ded47e0b3b2bd
     .claude/skills/agent-rules/references/directory-coverage.md: sha256:e02da36e1160dcbd7e94f27329e746e0375d9085d54e684e088d50ca5dc33603
     .claude/skills/agent-rules/references/examples/coding-agent-cli/AGENTS.md: sha256:6c3b82585230b92061417b8e3dcfcfe58ef6808314ab36c2ba1412cddeaf3584
     .claude/skills/agent-rules/references/examples/coding-agent-cli/go.mod: sha256:c4f3207e7d8fce069f1ed96214910d06135cf31075969b514efe7c09620807a3
@@ -1492,11 +1491,11 @@ dependencies:
     .claude/skills/agent-rules/references/examples/t3x-rte-ckeditor-image/Classes-AGENTS.md: sha256:18c70510d702bdb19f0635cf56b7fd1d43f33b261195c08a076bda7cdb6e47ef
     .claude/skills/agent-rules/references/examples/t3x-rte-ckeditor-image/composer.json: sha256:d88fa6640355e9aa4d006bfadb54d897833b926868ce7007bbac01cf405f2d7f
     .claude/skills/agent-rules/references/feedback-memory-schema.md: sha256:680ef4a20e26d1bad4512ee99af8d9e1163e3ff4d76ed99461285e97dbab6a79
-    .claude/skills/agent-rules/references/fleet-sync-sweep.md: sha256:b5d90d0de391431bbf17cd5299def22f65809adc994edb9be9682740ea4925c3
+    .claude/skills/agent-rules/references/fleet-sync-sweep.md: sha256:a9d49de2e295ae5ff8173a4f6bb2c5a556f16ed1d54df3ac0314ea7681ae2a45
     .claude/skills/agent-rules/references/git-hooks-setup.md: sha256:81279d0f0fff8ef0c4c02736c33a30e2e4d750b17905524cd0ec7add8774fbc8
     .claude/skills/agent-rules/references/output-structure.md: sha256:125eac6a2a0cd01d60342fcd02e942c50c9fc275e9d8dccb74f377ed289bbdeb
-    .claude/skills/agent-rules/references/quality-rubric.md: sha256:3dff922647f8910be2e582a5b7cc12d8c71af52bf468923d2b44a3014138a76e
-    .claude/skills/agent-rules/references/scripts-guide.md: sha256:fbbea9f9591435643d55c3450612f696aceb6332e23e8134fc03f2c67042e604
+    .claude/skills/agent-rules/references/quality-rubric.md: sha256:5b5d976ba31c81ecfaaa3d84b31efa077f49c387e56ae35f270dac52e032cd92
+    .claude/skills/agent-rules/references/scripts-guide.md: sha256:03a48a632c033592da7d6ca3d8c276693a7a7ee9044175e1f71719df8710a214
     .claude/skills/agent-rules/references/verification-guide.md: sha256:2bb752e67e68ac83f8d7f8ba939388a992c67d71c6e8533750bcd959a41ed7d0
     .claude/skills/agent-rules/scripts/analyze-git-history.sh: sha256:af31c9c0816150dd64c02f9e9f1d8e7f61a5c2a55d3d1c4fabb02adcb7ea9931
     .claude/skills/agent-rules/scripts/check-freshness.sh: sha256:9f5531e152f1ca6b4c3587c6c74e6bc50df99b028994ff32c227c504dce76282
@@ -1517,7 +1516,7 @@ dependencies:
     .claude/skills/agent-rules/scripts/extract-ide-settings.sh: sha256:5a58e2edd9d663f02beea5014b64f6ff0361eda483f8c4e365d3614e7dc9899c
     .claude/skills/agent-rules/scripts/extract-platform-files.sh: sha256:15f43771e032996ef030f90f85b7d3444c969dd2be5855c0ffa5d4f7f7a316ce
     .claude/skills/agent-rules/scripts/extract-quality-configs.sh: sha256:c23bd54b4216b380627e8ca3c1a8e962227f9f9333b91748c82879c377945b9a
-    .claude/skills/agent-rules/scripts/generate-agents.sh: sha256:7963b1917d91be1ee2843ed76b9360898c7276928e3c44c84f472efb4bc64b7a
+    .claude/skills/agent-rules/scripts/generate-agents.sh: sha256:9807e2c290458ad1eee8cd9c0eb89a09588884c8a661157082fb379a09f2fcc3
     .claude/skills/agent-rules/scripts/generate-file-map.sh: sha256:a13f9197e8e7f805421b615c6dc4a212e4915914444a6f2184cbd91c42eb6909
     .claude/skills/agent-rules/scripts/lib/config-root.sh: sha256:51e9b61a3f4e301c8ccf4256db7ced476ebb8ea8b2465c0193748a1bd6033caf
     .claude/skills/agent-rules/scripts/lib/git.sh: sha256:8730c27d9b5604dee18e89163b0d7e945fe309acf9f214d3f636a168e0aebd27
@@ -1527,32 +1526,33 @@ dependencies:
     .claude/skills/agent-rules/scripts/tests/test-agents-file-write-boundary.sh: sha256:4ac1778cd7f3a0ffec2a8d6ad52aff409b4b0054c29c867699b7c273e3717ee1
     .claude/skills/agent-rules/scripts/tests/test-agents-scan-dependency-trees.sh: sha256:02dfebab8b48e19a06940e55d5ecc929c843b08150f987a90378ad85e4ed3dd7
     .claude/skills/agent-rules/scripts/tests/test-changelog-rule.sh: sha256:26b2a6ce97070051820cce326931ce1ee31266a1ad57b2f1cfb1d3aad719088d
-    .claude/skills/agent-rules/scripts/tests/test-claude-import-file.sh: sha256:741e069a5ce9e1b198974b2be6a7c985e5e353c7f82dd579bc1608d81d6d8dd9
+    .claude/skills/agent-rules/scripts/tests/test-claude-import-file.sh: sha256:59b7d33444d16f4a67de700f8a03249e3482b9cb4535dd40e9641a36df8d31ca
     .claude/skills/agent-rules/scripts/tests/test-command-allowlist.sh: sha256:e7d2840376d2b577898430f3cc9d71bb007116eb6f7c762617f13a72dc4be7bb
-    .claude/skills/agent-rules/scripts/tests/test-dependency-tree-exclusion.sh: sha256:279a12c2f8cbde6f25d6cc784df5741cd024a7a40551a8207e856495d25bb8d9
+    .claude/skills/agent-rules/scripts/tests/test-dependency-tree-exclusion.sh: sha256:69a95ea5f16f0f80143ceb21f98aabddfbcb3dff0fc357fa70b110a15b6e26a7
     .claude/skills/agent-rules/scripts/tests/test-extract-commands-real-scripts.sh: sha256:8fb0f63a28ffd0a9f7dc92e15031bbf3f83d39bc476dd02c9a6003bcc9a9bb7a
     .claude/skills/agent-rules/scripts/tests/test-extract-github-settings.sh: sha256:c6ea9eb8e69fe798782d9027304da74b89569708dc14c63cab7510aa21e9c743
     .claude/skills/agent-rules/scripts/tests/test-git-history-counts.sh: sha256:d07f122790d348ac6e4ca58c89febb66614f3b2e4851dbc051c0f3049edd9b15
     .claude/skills/agent-rules/scripts/tests/test-golden-sample-file-names.sh: sha256:6d37646cefeb1e2e31d1f122c1353978ab01942f495f2fde228ee9547efc04eb
-    .claude/skills/agent-rules/scripts/tests/test-json-manifest.sh: sha256:bdfa093710b8a01bd8b8334daf49595239d3f44a8240a56e3d732aa061b02b5c
+    .claude/skills/agent-rules/scripts/tests/test-json-manifest.sh: sha256:13d354841600ab35420ce207e3a7d98a465338498e7958eb3b00ae8c729b95d0
     .claude/skills/agent-rules/scripts/tests/test-last-verified-opt-in.sh: sha256:0ce1266310892599216f4bebb3c159bd9342e6a305b8b9286e514be054d53248
     .claude/skills/agent-rules/scripts/tests/test-make-target-lookup.sh: sha256:c29c4cd5c219304dcf6b3f5583e1801584e962a9000eb7616f4d67ea6a2750e5
     .claude/skills/agent-rules/scripts/tests/test-merge-heuristic.sh: sha256:b8eee18159264bd0d978bfd104170f49a2bdf1ca9472dbac001f9771bf4f9a4f
     .claude/skills/agent-rules/scripts/tests/test-scope-index-heading.sh: sha256:d7c3c9a57b74a265f9f149fb92ce888b6f46240364a36511dc41382714ac9672
     .claude/skills/agent-rules/scripts/tests/test-scope-index-keeps-existing.sh: sha256:7e4210c413dec659db1ac258b4c09b727fe0cc25c308f423c4058ea185603c45
     .claude/skills/agent-rules/scripts/tests/test-smoke-clock-step.sh: sha256:6878ebc210a2fdbf26e043c630c72fa2c57a8199894d5ae7599d0b56375d39a1
-    .claude/skills/agent-rules/scripts/tests/test-symlink-write-boundary.sh: sha256:a674cd20423b5eceeda4eb4c54efb47370ca64411ac9d9120597c25eb491b9b7
+    .claude/skills/agent-rules/scripts/tests/test-symlink-write-boundary.sh: sha256:8826fba719631cc00b8e963791631254cf93704e93c2bb7c90d3356699706d89
     .claude/skills/agent-rules/scripts/tests/test-untrusted-git-config.sh: sha256:653f81b939e2947026b93e3693fb61de4c1827d8851f387d527b10b99f606b97
     .claude/skills/agent-rules/scripts/tests/test-verification-sidecar.sh: sha256:10c08cb5564735f5d0ec6b8bbbd17cd5de0b5d6fcb53853300c5d1138e929cda
-    .claude/skills/agent-rules/scripts/validate-structure.sh: sha256:ccfe7117b94f88eea867a2fd11e2bb3fa5ab8f8cc7c91bfc0f65d51f086bb3e2
-    .claude/skills/agent-rules/scripts/verify-commands.sh: sha256:55534d317d37c3a9261fea7fbcbd1406b0ef2636efaebb6e0de48c0814ed7277
+    .claude/skills/agent-rules/scripts/tests/test-verify-commands-path.sh: sha256:b7fbf0a275972c033d0aa813fc77f1c2da1c0104bf3d39cf915c5531a2f694f9
+    .claude/skills/agent-rules/scripts/validate-structure.sh: sha256:53ada132c45505b90eccad3cfcebe66420f2f599e9d971bf5a8c1e716357bdd8
+    .claude/skills/agent-rules/scripts/verify-commands.sh: sha256:09973833a2a615dfdfa235eae426125ab0b86d6a288e276a200a9522b61eb6f9
     .claude/skills/agent-rules/scripts/verify-content.sh: sha256:029aa53c25d5a7947388529ae3ef7e0aaf73ce391f89404783426279a8e5b9d0
-  content_hash: sha256:a341f04a33d8034a0bc66d2de9d1dd99b748749c9a2518a1646084df5c14b325
+  content_hash: sha256:edcb38630d8e567b1a5b0acd2044aac9ffb713bc4aea0b6e8b3d161e07b64dd3
 - repo_url: pulumi/agent-skills
   name: package-usage
   host: github.com
-  resolved_commit: 60a692fb61cd61aeb39c3488de54f065eecea591
-  resolved_ref: 60a692fb61cd61aeb39c3488de54f065eecea591
+  resolved_commit: ed5c8c34dc0dc24dad2a82cb605641402f41b146
+  resolved_ref: ed5c8c34dc0dc24dad2a82cb605641402f41b146
   version: unknown
   virtual_path: pulumi/skills/package-usage
   is_virtual: true
@@ -1585,8 +1585,8 @@ dependencies:
 - repo_url: pulumi/agent-skills
   name: provider-upgrade
   host: github.com
-  resolved_commit: 60a692fb61cd61aeb39c3488de54f065eecea591
-  resolved_ref: 60a692fb61cd61aeb39c3488de54f065eecea591
+  resolved_commit: ed5c8c34dc0dc24dad2a82cb605641402f41b146
+  resolved_ref: ed5c8c34dc0dc24dad2a82cb605641402f41b146
   version: unknown
   virtual_path: pulumi/skills/provider-upgrade
   is_virtual: true
@@ -1627,8 +1627,8 @@ dependencies:
 - repo_url: pulumi/agent-skills
   name: pulumi-automation-api
   host: github.com
-  resolved_commit: 60a692fb61cd61aeb39c3488de54f065eecea591
-  resolved_ref: 60a692fb61cd61aeb39c3488de54f065eecea591
+  resolved_commit: ed5c8c34dc0dc24dad2a82cb605641402f41b146
+  resolved_ref: ed5c8c34dc0dc24dad2a82cb605641402f41b146
   version: unknown
   virtual_path: pulumi/skills/pulumi-automation-api
   is_virtual: true
@@ -1661,8 +1661,8 @@ dependencies:
 - repo_url: pulumi/agent-skills
   name: pulumi-best-practices
   host: github.com
-  resolved_commit: 60a692fb61cd61aeb39c3488de54f065eecea591
-  resolved_ref: 60a692fb61cd61aeb39c3488de54f065eecea591
+  resolved_commit: ed5c8c34dc0dc24dad2a82cb605641402f41b146
+  resolved_ref: ed5c8c34dc0dc24dad2a82cb605641402f41b146
   version: unknown
   virtual_path: pulumi/skills/pulumi-best-practices
   is_virtual: true
@@ -1680,14 +1680,14 @@ dependencies:
   - .claude/skills/pulumi-best-practices/use_cases.yaml
   deployed_file_hashes:
     .agents/skills/pulumi-best-practices/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .agents/skills/pulumi-best-practices/SKILL.md: sha256:701bf94433f77f7851ed979ea74700a50dc69f958a20327f13da53d6a1468765
+    .agents/skills/pulumi-best-practices/SKILL.md: sha256:5803d929ad4a1e7c58aabb5307b6bd12849e0d7d7221364ae082bf909ebe64dd
     .agents/skills/pulumi-best-practices/agents/openai.yaml: sha256:2026466b871f83c3a00164eea9c20e3e913712faf56f76241be9d9fbd40bdf88
     .agents/skills/pulumi-best-practices/use_cases.yaml: sha256:e3de56d96bd00a3c3a146e40a021ad03ca3d2e16319b00225deb4a8d708a0980
     .claude/skills/pulumi-best-practices/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .claude/skills/pulumi-best-practices/SKILL.md: sha256:701bf94433f77f7851ed979ea74700a50dc69f958a20327f13da53d6a1468765
+    .claude/skills/pulumi-best-practices/SKILL.md: sha256:5803d929ad4a1e7c58aabb5307b6bd12849e0d7d7221364ae082bf909ebe64dd
     .claude/skills/pulumi-best-practices/agents/openai.yaml: sha256:2026466b871f83c3a00164eea9c20e3e913712faf56f76241be9d9fbd40bdf88
     .claude/skills/pulumi-best-practices/use_cases.yaml: sha256:e3de56d96bd00a3c3a146e40a021ad03ca3d2e16319b00225deb4a8d708a0980
-  content_hash: sha256:c09243f6e909470f9ec0cddddd0193b718f8459776d1a1dc7b0315d426f425be
+  content_hash: sha256:b3b858cb0f7aecccff385f86ddaa1e74f3e311b135b18d40170f04db98098b07
   carried_licenses:
   - path: LICENSE
     source: LICENSE
@@ -1695,8 +1695,8 @@ dependencies:
 - repo_url: pulumi/agent-skills
   name: pulumi-component
   host: github.com
-  resolved_commit: 60a692fb61cd61aeb39c3488de54f065eecea591
-  resolved_ref: 60a692fb61cd61aeb39c3488de54f065eecea591
+  resolved_commit: ed5c8c34dc0dc24dad2a82cb605641402f41b146
+  resolved_ref: ed5c8c34dc0dc24dad2a82cb605641402f41b146
   version: unknown
   virtual_path: pulumi/skills/pulumi-component
   is_virtual: true
@@ -1729,8 +1729,8 @@ dependencies:
 - repo_url: pulumi/agent-skills
   name: pulumi-debug-failed-operation
   host: github.com
-  resolved_commit: 60a692fb61cd61aeb39c3488de54f065eecea591
-  resolved_ref: 60a692fb61cd61aeb39c3488de54f065eecea591
+  resolved_commit: ed5c8c34dc0dc24dad2a82cb605641402f41b146
+  resolved_ref: ed5c8c34dc0dc24dad2a82cb605641402f41b146
   version: unknown
   virtual_path: pulumi/skills/pulumi-debug-failed-operation
   is_virtual: true
@@ -1740,22 +1740,26 @@ dependencies:
   - .agents/skills/pulumi-debug-failed-operation/LICENSE
   - .agents/skills/pulumi-debug-failed-operation/SKILL.md
   - .agents/skills/pulumi-debug-failed-operation/agents/openai.yaml
+  - .agents/skills/pulumi-debug-failed-operation/references/common-failures.md
   - .agents/skills/pulumi-debug-failed-operation/use_cases.yaml
   - .claude/skills/pulumi-debug-failed-operation
   - .claude/skills/pulumi-debug-failed-operation/LICENSE
   - .claude/skills/pulumi-debug-failed-operation/SKILL.md
   - .claude/skills/pulumi-debug-failed-operation/agents/openai.yaml
+  - .claude/skills/pulumi-debug-failed-operation/references/common-failures.md
   - .claude/skills/pulumi-debug-failed-operation/use_cases.yaml
   deployed_file_hashes:
     .agents/skills/pulumi-debug-failed-operation/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .agents/skills/pulumi-debug-failed-operation/SKILL.md: sha256:7a83abe3d985041e07ec1220c375376ebe9c6a140917a9565c38f0d9db72f034
+    .agents/skills/pulumi-debug-failed-operation/SKILL.md: sha256:63839c9fcb03be12c05e494ae9f58a1c8bd93155135546239f71870644ad8969
     .agents/skills/pulumi-debug-failed-operation/agents/openai.yaml: sha256:e397fc46bdd1a74e8e5dcbb2a2354d27075f4a7800a95248cb657ee1b286f30a
+    .agents/skills/pulumi-debug-failed-operation/references/common-failures.md: sha256:09806b42f44a3ed9f04de40a23d535d920949313f295115c0f7128daff256566
     .agents/skills/pulumi-debug-failed-operation/use_cases.yaml: sha256:a59f4c56dd71d95cd247da20b9bb6d0d93b75a562c6508c19e9ae1bff909dd38
     .claude/skills/pulumi-debug-failed-operation/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .claude/skills/pulumi-debug-failed-operation/SKILL.md: sha256:7a83abe3d985041e07ec1220c375376ebe9c6a140917a9565c38f0d9db72f034
+    .claude/skills/pulumi-debug-failed-operation/SKILL.md: sha256:63839c9fcb03be12c05e494ae9f58a1c8bd93155135546239f71870644ad8969
     .claude/skills/pulumi-debug-failed-operation/agents/openai.yaml: sha256:e397fc46bdd1a74e8e5dcbb2a2354d27075f4a7800a95248cb657ee1b286f30a
+    .claude/skills/pulumi-debug-failed-operation/references/common-failures.md: sha256:09806b42f44a3ed9f04de40a23d535d920949313f295115c0f7128daff256566
     .claude/skills/pulumi-debug-failed-operation/use_cases.yaml: sha256:a59f4c56dd71d95cd247da20b9bb6d0d93b75a562c6508c19e9ae1bff909dd38
-  content_hash: sha256:fe60f9647e7f0c18e8876ba42b54b860c8796bde7841ce868970cbd8961c8291
+  content_hash: sha256:8bedcd1972dae77c0fb5c349421f859ee6e862b8f0f381bac3a3b3acb694bacb
   carried_licenses:
   - path: LICENSE
     source: LICENSE
@@ -1763,8 +1767,8 @@ dependencies:
 - repo_url: pulumi/agent-skills
   name: pulumi-esc
   host: github.com
-  resolved_commit: 60a692fb61cd61aeb39c3488de54f065eecea591
-  resolved_ref: 60a692fb61cd61aeb39c3488de54f065eecea591
+  resolved_commit: ed5c8c34dc0dc24dad2a82cb605641402f41b146
+  resolved_ref: ed5c8c34dc0dc24dad2a82cb605641402f41b146
   version: unknown
   virtual_path: pulumi/skills/pulumi-esc
   is_virtual: true
@@ -1797,8 +1801,8 @@ dependencies:
 - repo_url: pulumi/agent-skills
   name: pulumi-overview
   host: github.com
-  resolved_commit: 60a692fb61cd61aeb39c3488de54f065eecea591
-  resolved_ref: 60a692fb61cd61aeb39c3488de54f065eecea591
+  resolved_commit: ed5c8c34dc0dc24dad2a82cb605641402f41b146
+  resolved_ref: ed5c8c34dc0dc24dad2a82cb605641402f41b146
   version: unknown
   virtual_path: pulumi/skills/pulumi-overview
   is_virtual: true
@@ -1814,12 +1818,12 @@ dependencies:
   - .claude/skills/pulumi-overview/use_cases.yaml
   deployed_file_hashes:
     .agents/skills/pulumi-overview/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .agents/skills/pulumi-overview/SKILL.md: sha256:273d233d7ffc3739d5c38b1d2b536bb1b57b0f706f7b7c3c763ce44a7835a905
+    .agents/skills/pulumi-overview/SKILL.md: sha256:8fe072b37141592968cb1777038c7d42494cb75bd4f60ffcd3e163325b50cede
     .agents/skills/pulumi-overview/use_cases.yaml: sha256:eb7058582acbe0cc874468704d977d9832afc5a914581fa6b859a6c2552cb95e
     .claude/skills/pulumi-overview/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .claude/skills/pulumi-overview/SKILL.md: sha256:273d233d7ffc3739d5c38b1d2b536bb1b57b0f706f7b7c3c763ce44a7835a905
+    .claude/skills/pulumi-overview/SKILL.md: sha256:8fe072b37141592968cb1777038c7d42494cb75bd4f60ffcd3e163325b50cede
     .claude/skills/pulumi-overview/use_cases.yaml: sha256:eb7058582acbe0cc874468704d977d9832afc5a914581fa6b859a6c2552cb95e
-  content_hash: sha256:881f13c14d94c0c838de0aae9bf44db28c0d6b7590dd1afadea326d905b14fe1
+  content_hash: sha256:61e4096250d2a35a558f2ab49e8e495fb6ba3567a588336e3b1cd9bf1c3fbf95
   carried_licenses:
   - path: LICENSE
     source: LICENSE
@@ -2255,8 +2259,8 @@ dependencies:
 - repo_url: sickn33/agentic-awesome-skills
   name: typescript-expert
   host: github.com
-  resolved_commit: 166f581cfdc37d94cf56efe4454fb06a5759776c
-  resolved_ref: 166f581cfdc37d94cf56efe4454fb06a5759776c
+  resolved_commit: 00a4cf931d73804619de50f776cf406a85a77844
+  resolved_ref: 00a4cf931d73804619de50f776cf406a85a77844
   version: unknown
   virtual_path: skills/typescript-expert
   is_virtual: true
@@ -2278,18 +2282,18 @@ dependencies:
   - .claude/skills/typescript-expert/scripts/ts_diagnostic.py
   deployed_file_hashes:
     .agents/skills/typescript-expert/LICENSE: sha256:af98370a7edc0f00ec46979d049517833c9a7fa2ba74e3cf8cc42f7db557299d
-    .agents/skills/typescript-expert/SKILL.md: sha256:aae155b6b7fb86e45c6e4175d44daadc66815dd2558ef7a07971ad546dbd2b95
+    .agents/skills/typescript-expert/SKILL.md: sha256:02c7330a0ee0b41054e9ceaab221dcd9cf7f5ab47a441719fa7e201e89bb5c7a
     .agents/skills/typescript-expert/references/tsconfig-strict.json: sha256:baa3936ec045998a5b751166cc118ce9e9c7877f583562e75849f0a1d8bc59ac
-    .agents/skills/typescript-expert/references/typescript-cheatsheet.md: sha256:48e2298805f0f0f1081a2a3637470dac17714f838b6ae594a036a1c5364b6c5a
+    .agents/skills/typescript-expert/references/typescript-cheatsheet.md: sha256:02ce8ba688ea1be62afdbc0a23e607875cbce16bb7d67eb782dfeddcefaf3c13
     .agents/skills/typescript-expert/references/utility-types.ts: sha256:a96def4d1ac0e12ca093d13a2153cb198e017102d4604ba02f65773acee2a7cb
     .agents/skills/typescript-expert/scripts/ts_diagnostic.py: sha256:5dcd386432dee5c5db2e912ae196a924452e3756c249b704064e8edd786e6258
     .claude/skills/typescript-expert/LICENSE: sha256:af98370a7edc0f00ec46979d049517833c9a7fa2ba74e3cf8cc42f7db557299d
-    .claude/skills/typescript-expert/SKILL.md: sha256:aae155b6b7fb86e45c6e4175d44daadc66815dd2558ef7a07971ad546dbd2b95
+    .claude/skills/typescript-expert/SKILL.md: sha256:02c7330a0ee0b41054e9ceaab221dcd9cf7f5ab47a441719fa7e201e89bb5c7a
     .claude/skills/typescript-expert/references/tsconfig-strict.json: sha256:baa3936ec045998a5b751166cc118ce9e9c7877f583562e75849f0a1d8bc59ac
-    .claude/skills/typescript-expert/references/typescript-cheatsheet.md: sha256:48e2298805f0f0f1081a2a3637470dac17714f838b6ae594a036a1c5364b6c5a
+    .claude/skills/typescript-expert/references/typescript-cheatsheet.md: sha256:02ce8ba688ea1be62afdbc0a23e607875cbce16bb7d67eb782dfeddcefaf3c13
     .claude/skills/typescript-expert/references/utility-types.ts: sha256:a96def4d1ac0e12ca093d13a2153cb198e017102d4604ba02f65773acee2a7cb
     .claude/skills/typescript-expert/scripts/ts_diagnostic.py: sha256:5dcd386432dee5c5db2e912ae196a924452e3756c249b704064e8edd786e6258
-  content_hash: sha256:1fc036c62d490894889aa99777a473fede18950a5fac70483bddcb7aa1ddcec2
+  content_hash: sha256:694354919c72eec42152927f66090311ba61e0256c34edc889779c70b94cb8ba
   carried_licenses:
   - path: LICENSE
     source: LICENSE
@@ -2297,8 +2301,8 @@ dependencies:
 - repo_url: wshobson/agents
   name: shellcheck-configuration
   host: github.com
-  resolved_commit: c96b5f6552dba32e4492307493ee613581430715
-  resolved_ref: c96b5f6552dba32e4492307493ee613581430715
+  resolved_commit: e66c24f24d475dff3d34cc3042038b4003ced44e
+  resolved_ref: e66c24f24d475dff3d34cc3042038b4003ced44e
   version: unknown
   virtual_path: plugins/shell-scripting/skills/shellcheck-configuration
   is_virtual: true
@@ -2561,22 +2565,13 @@ deployments:
   content_hash: sha256:69ed3f9b031510f67b7d3431b9d9dceb72e781cc5da244046f82ab67f6e1b487
 - kind: project-relative
   target: claude
-  value: .claude/skills/agent-rules/CLAUDE.md
-  runtime: null
-  scope: project
-  owners:
-  - netresearch/agent-rules-skill/skills/agent-rules
-  active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:69ed3f9b031510f67b7d3431b9d9dceb72e781cc5da244046f82ab67f6e1b487
-- kind: project-relative
-  target: claude
   value: .claude/skills/agent-rules/SKILL.md
   runtime: null
   scope: project
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:a10291b213c3091da39cae160f27cd10cbfe5325cc65bfc8ab048e3a62839de9
+  content_hash: sha256:837f5a422f005eda537409d7833d0e9bb4f95d613283ca2b3cc989fb9ae241f3
 - kind: project-relative
   target: claude
   value: .claude/skills/agent-rules/assets/.markdownlint-cli2.jsonc
@@ -2846,7 +2841,7 @@ deployments:
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:eb3ca9cc8e44a7cdef6f96be0f653adf8248c1fcfdf08d01ed1449d1be834bc6
+  content_hash: sha256:d9ba8d58eabb38a3437aa40084bb2d58c394f837e031806cdd14c85efc9e6590
 - kind: project-relative
   target: claude
   value: .claude/skills/agent-rules/evals/evals.json
@@ -2855,7 +2850,7 @@ deployments:
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:c0714261c444c9101ed518cec87b30d12092c22e903090e40dc0cab8f5947e73
+  content_hash: sha256:b3feb805ff6788985edabc6454e332fc99e0ae276531e797b85d5c0ccd8aba41
 - kind: project-relative
   target: claude
   value: .claude/skills/agent-rules/references/ai-contribution-guidelines.md
@@ -2873,7 +2868,7 @@ deployments:
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:1cd1bbd92c14fdf72dfd2752c08f9d663f2642f6387b2e193b268e6008aefe9d
+  content_hash: sha256:97fde6cc3797e5273315ec30e63fd12c738ba6284c913116393ded47e0b3b2bd
 - kind: project-relative
   target: claude
   value: .claude/skills/agent-rules/references/directory-coverage.md
@@ -3674,7 +3669,7 @@ deployments:
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:b5d90d0de391431bbf17cd5299def22f65809adc994edb9be9682740ea4925c3
+  content_hash: sha256:a9d49de2e295ae5ff8173a4f6bb2c5a556f16ed1d54df3ac0314ea7681ae2a45
 - kind: project-relative
   target: claude
   value: .claude/skills/agent-rules/references/git-hooks-setup.md
@@ -3701,7 +3696,7 @@ deployments:
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:3dff922647f8910be2e582a5b7cc12d8c71af52bf468923d2b44a3014138a76e
+  content_hash: sha256:5b5d976ba31c81ecfaaa3d84b31efa077f49c387e56ae35f270dac52e032cd92
 - kind: project-relative
   target: claude
   value: .claude/skills/agent-rules/references/scripts-guide.md
@@ -3710,7 +3705,7 @@ deployments:
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:fbbea9f9591435643d55c3450612f696aceb6332e23e8134fc03f2c67042e604
+  content_hash: sha256:03a48a632c033592da7d6ca3d8c276693a7a7ee9044175e1f71719df8710a214
 - kind: project-relative
   target: claude
   value: .claude/skills/agent-rules/references/verification-guide.md
@@ -3899,7 +3894,7 @@ deployments:
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:7963b1917d91be1ee2843ed76b9360898c7276928e3c44c84f472efb4bc64b7a
+  content_hash: sha256:9807e2c290458ad1eee8cd9c0eb89a09588884c8a661157082fb379a09f2fcc3
 - kind: project-relative
   target: claude
   value: .claude/skills/agent-rules/scripts/generate-file-map.sh
@@ -3989,7 +3984,7 @@ deployments:
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:741e069a5ce9e1b198974b2be6a7c985e5e353c7f82dd579bc1608d81d6d8dd9
+  content_hash: sha256:59b7d33444d16f4a67de700f8a03249e3482b9cb4535dd40e9641a36df8d31ca
 - kind: project-relative
   target: claude
   value: .claude/skills/agent-rules/scripts/tests/test-command-allowlist.sh
@@ -4007,7 +4002,7 @@ deployments:
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:279a12c2f8cbde6f25d6cc784df5741cd024a7a40551a8207e856495d25bb8d9
+  content_hash: sha256:69a95ea5f16f0f80143ceb21f98aabddfbcb3dff0fc357fa70b110a15b6e26a7
 - kind: project-relative
   target: claude
   value: .claude/skills/agent-rules/scripts/tests/test-extract-commands-real-scripts.sh
@@ -4052,7 +4047,7 @@ deployments:
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:bdfa093710b8a01bd8b8334daf49595239d3f44a8240a56e3d732aa061b02b5c
+  content_hash: sha256:13d354841600ab35420ce207e3a7d98a465338498e7958eb3b00ae8c729b95d0
 - kind: project-relative
   target: claude
   value: .claude/skills/agent-rules/scripts/tests/test-last-verified-opt-in.sh
@@ -4115,7 +4110,7 @@ deployments:
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:a674cd20423b5eceeda4eb4c54efb47370ca64411ac9d9120597c25eb491b9b7
+  content_hash: sha256:8826fba719631cc00b8e963791631254cf93704e93c2bb7c90d3356699706d89
 - kind: project-relative
   target: claude
   value: .claude/skills/agent-rules/scripts/tests/test-untrusted-git-config.sh
@@ -4136,13 +4131,22 @@ deployments:
   content_hash: sha256:10c08cb5564735f5d0ec6b8bbbd17cd5de0b5d6fcb53853300c5d1138e929cda
 - kind: project-relative
   target: claude
+  value: .claude/skills/agent-rules/scripts/tests/test-verify-commands-path.sh
+  runtime: null
+  scope: project
+  owners:
+  - netresearch/agent-rules-skill/skills/agent-rules
+  active_owner: netresearch/agent-rules-skill/skills/agent-rules
+  content_hash: sha256:b7fbf0a275972c033d0aa813fc77f1c2da1c0104bf3d39cf915c5531a2f694f9
+- kind: project-relative
+  target: claude
   value: .claude/skills/agent-rules/scripts/validate-structure.sh
   runtime: null
   scope: project
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:ccfe7117b94f88eea867a2fd11e2bb3fa5ab8f8cc7c91bfc0f65d51f086bb3e2
+  content_hash: sha256:53ada132c45505b90eccad3cfcebe66420f2f599e9d971bf5a8c1e716357bdd8
 - kind: project-relative
   target: claude
   value: .claude/skills/agent-rules/scripts/verify-commands.sh
@@ -4151,7 +4155,7 @@ deployments:
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:55534d317d37c3a9261fea7fbcbd1406b0ef2636efaebb6e0de48c0814ed7277
+  content_hash: sha256:09973833a2a615dfdfa235eae426125ab0b86d6a288e276a200a9522b61eb6f9
 - kind: project-relative
   target: claude
   value: .claude/skills/agent-rules/scripts/verify-content.sh
@@ -5672,7 +5676,7 @@ deployments:
   owners:
   - jeffallan/claude-skills/plugin/skills/golang-pro
   active_owner: jeffallan/claude-skills/plugin/skills/golang-pro
-  content_hash: sha256:056e7141e481d24656202c80ca1c86c6f971b663d594dbfef17bb6e1faabdca2
+  content_hash: sha256:01cc3b619a7dfa55faf3e7cb8c8133560098355374e47edd645e219670512baa
 - kind: project-relative
   target: claude
   value: .claude/skills/golang-pro/references/concurrency.md
@@ -5681,7 +5685,7 @@ deployments:
   owners:
   - jeffallan/claude-skills/plugin/skills/golang-pro
   active_owner: jeffallan/claude-skills/plugin/skills/golang-pro
-  content_hash: sha256:2f19694806d4db4c94ec0a2e48734426d20834dba3da7a6ec2e5a9fc628df078
+  content_hash: sha256:bcfd97d835ff45a596a34410937c70cd58cb5444387d3bc302ec6af8966c7bc1
 - kind: project-relative
   target: claude
   value: .claude/skills/golang-pro/references/generics.md
@@ -5690,7 +5694,7 @@ deployments:
   owners:
   - jeffallan/claude-skills/plugin/skills/golang-pro
   active_owner: jeffallan/claude-skills/plugin/skills/golang-pro
-  content_hash: sha256:366d9303f68fa19258a19ed4fa9bb801dd9a01c8ee562fba440013f05957d2e2
+  content_hash: sha256:7bbb0508cd7dfb606b5dd583c0a20b805566e7767811bf48b090c035c48baa88
 - kind: project-relative
   target: claude
   value: .claude/skills/golang-pro/references/interfaces.md
@@ -5699,7 +5703,7 @@ deployments:
   owners:
   - jeffallan/claude-skills/plugin/skills/golang-pro
   active_owner: jeffallan/claude-skills/plugin/skills/golang-pro
-  content_hash: sha256:0cc55637ddfc76136631293676482c3da6416f0109ff53703ba2f0e57d8c8322
+  content_hash: sha256:5c5e0e7bbc0291298b1f264625fd25c4e31a474b66f4f66237362a0846183d09
 - kind: project-relative
   target: claude
   value: .claude/skills/golang-pro/references/project-structure.md
@@ -5708,7 +5712,7 @@ deployments:
   owners:
   - jeffallan/claude-skills/plugin/skills/golang-pro
   active_owner: jeffallan/claude-skills/plugin/skills/golang-pro
-  content_hash: sha256:dcc0e9e4a19ee769ff7dcef26ae600982206354e0edea09b266b4b3b54a75e75
+  content_hash: sha256:ac59bb81250995ab9fc4023339a8dabafd711bd2e22bb3723ffa854592a6a626
 - kind: project-relative
   target: claude
   value: .claude/skills/golang-pro/references/testing.md
@@ -5717,7 +5721,7 @@ deployments:
   owners:
   - jeffallan/claude-skills/plugin/skills/golang-pro
   active_owner: jeffallan/claude-skills/plugin/skills/golang-pro
-  content_hash: sha256:bbcddfc32d216711d5da60d437021d2c17bc417f5508b18a6bc4721325b575b8
+  content_hash: sha256:98d345afcbf3561df1f07d2ce5750a129c2343207d7cb30a722d5b9050de4eb8
 - kind: project-relative
   target: claude
   value: .claude/skills/grill-me
@@ -6122,7 +6126,7 @@ deployments:
   owners:
   - pulumi/agent-skills/pulumi/skills/pulumi-best-practices
   active_owner: pulumi/agent-skills/pulumi/skills/pulumi-best-practices
-  content_hash: sha256:701bf94433f77f7851ed979ea74700a50dc69f958a20327f13da53d6a1468765
+  content_hash: sha256:5803d929ad4a1e7c58aabb5307b6bd12849e0d7d7221364ae082bf909ebe64dd
 - kind: project-relative
   target: claude
   value: .claude/skills/pulumi-best-practices/agents/openai.yaml
@@ -6212,7 +6216,7 @@ deployments:
   owners:
   - pulumi/agent-skills/pulumi/skills/pulumi-debug-failed-operation
   active_owner: pulumi/agent-skills/pulumi/skills/pulumi-debug-failed-operation
-  content_hash: sha256:7a83abe3d985041e07ec1220c375376ebe9c6a140917a9565c38f0d9db72f034
+  content_hash: sha256:63839c9fcb03be12c05e494ae9f58a1c8bd93155135546239f71870644ad8969
 - kind: project-relative
   target: claude
   value: .claude/skills/pulumi-debug-failed-operation/agents/openai.yaml
@@ -6222,6 +6226,15 @@ deployments:
   - pulumi/agent-skills/pulumi/skills/pulumi-debug-failed-operation
   active_owner: pulumi/agent-skills/pulumi/skills/pulumi-debug-failed-operation
   content_hash: sha256:e397fc46bdd1a74e8e5dcbb2a2354d27075f4a7800a95248cb657ee1b286f30a
+- kind: project-relative
+  target: claude
+  value: .claude/skills/pulumi-debug-failed-operation/references/common-failures.md
+  runtime: null
+  scope: project
+  owners:
+  - pulumi/agent-skills/pulumi/skills/pulumi-debug-failed-operation
+  active_owner: pulumi/agent-skills/pulumi/skills/pulumi-debug-failed-operation
+  content_hash: sha256:09806b42f44a3ed9f04de40a23d535d920949313f295115c0f7128daff256566
 - kind: project-relative
   target: claude
   value: .claude/skills/pulumi-debug-failed-operation/use_cases.yaml
@@ -6302,7 +6315,7 @@ deployments:
   owners:
   - pulumi/agent-skills/pulumi/skills/pulumi-overview
   active_owner: pulumi/agent-skills/pulumi/skills/pulumi-overview
-  content_hash: sha256:273d233d7ffc3739d5c38b1d2b536bb1b57b0f706f7b7c3c763ce44a7835a905
+  content_hash: sha256:8fe072b37141592968cb1777038c7d42494cb75bd4f60ffcd3e163325b50cede
 - kind: project-relative
   target: claude
   value: .claude/skills/pulumi-overview/use_cases.yaml
@@ -6671,7 +6684,7 @@ deployments:
   owners:
   - sickn33/agentic-awesome-skills/skills/typescript-expert
   active_owner: sickn33/agentic-awesome-skills/skills/typescript-expert
-  content_hash: sha256:aae155b6b7fb86e45c6e4175d44daadc66815dd2558ef7a07971ad546dbd2b95
+  content_hash: sha256:02c7330a0ee0b41054e9ceaab221dcd9cf7f5ab47a441719fa7e201e89bb5c7a
 - kind: project-relative
   target: claude
   value: .claude/skills/typescript-expert/references/tsconfig-strict.json
@@ -6689,7 +6702,7 @@ deployments:
   owners:
   - sickn33/agentic-awesome-skills/skills/typescript-expert
   active_owner: sickn33/agentic-awesome-skills/skills/typescript-expert
-  content_hash: sha256:48e2298805f0f0f1081a2a3637470dac17714f838b6ae594a036a1c5364b6c5a
+  content_hash: sha256:02ce8ba688ea1be62afdbc0a23e607875cbce16bb7d67eb782dfeddcefaf3c13
 - kind: project-relative
   target: claude
   value: .claude/skills/typescript-expert/references/utility-types.ts
@@ -6890,22 +6903,13 @@ deployments:
   content_hash: sha256:69ed3f9b031510f67b7d3431b9d9dceb72e781cc5da244046f82ab67f6e1b487
 - kind: project-relative
   target: codex
-  value: .agents/skills/agent-rules/CLAUDE.md
-  runtime: null
-  scope: project
-  owners:
-  - netresearch/agent-rules-skill/skills/agent-rules
-  active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:69ed3f9b031510f67b7d3431b9d9dceb72e781cc5da244046f82ab67f6e1b487
-- kind: project-relative
-  target: codex
   value: .agents/skills/agent-rules/SKILL.md
   runtime: null
   scope: project
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:a10291b213c3091da39cae160f27cd10cbfe5325cc65bfc8ab048e3a62839de9
+  content_hash: sha256:837f5a422f005eda537409d7833d0e9bb4f95d613283ca2b3cc989fb9ae241f3
 - kind: project-relative
   target: codex
   value: .agents/skills/agent-rules/assets/.markdownlint-cli2.jsonc
@@ -7175,7 +7179,7 @@ deployments:
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:eb3ca9cc8e44a7cdef6f96be0f653adf8248c1fcfdf08d01ed1449d1be834bc6
+  content_hash: sha256:d9ba8d58eabb38a3437aa40084bb2d58c394f837e031806cdd14c85efc9e6590
 - kind: project-relative
   target: codex
   value: .agents/skills/agent-rules/evals/evals.json
@@ -7184,7 +7188,7 @@ deployments:
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:c0714261c444c9101ed518cec87b30d12092c22e903090e40dc0cab8f5947e73
+  content_hash: sha256:b3feb805ff6788985edabc6454e332fc99e0ae276531e797b85d5c0ccd8aba41
 - kind: project-relative
   target: codex
   value: .agents/skills/agent-rules/references/ai-contribution-guidelines.md
@@ -7202,7 +7206,7 @@ deployments:
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:1cd1bbd92c14fdf72dfd2752c08f9d663f2642f6387b2e193b268e6008aefe9d
+  content_hash: sha256:97fde6cc3797e5273315ec30e63fd12c738ba6284c913116393ded47e0b3b2bd
 - kind: project-relative
   target: codex
   value: .agents/skills/agent-rules/references/directory-coverage.md
@@ -8003,7 +8007,7 @@ deployments:
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:b5d90d0de391431bbf17cd5299def22f65809adc994edb9be9682740ea4925c3
+  content_hash: sha256:a9d49de2e295ae5ff8173a4f6bb2c5a556f16ed1d54df3ac0314ea7681ae2a45
 - kind: project-relative
   target: codex
   value: .agents/skills/agent-rules/references/git-hooks-setup.md
@@ -8030,7 +8034,7 @@ deployments:
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:3dff922647f8910be2e582a5b7cc12d8c71af52bf468923d2b44a3014138a76e
+  content_hash: sha256:5b5d976ba31c81ecfaaa3d84b31efa077f49c387e56ae35f270dac52e032cd92
 - kind: project-relative
   target: codex
   value: .agents/skills/agent-rules/references/scripts-guide.md
@@ -8039,7 +8043,7 @@ deployments:
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:fbbea9f9591435643d55c3450612f696aceb6332e23e8134fc03f2c67042e604
+  content_hash: sha256:03a48a632c033592da7d6ca3d8c276693a7a7ee9044175e1f71719df8710a214
 - kind: project-relative
   target: codex
   value: .agents/skills/agent-rules/references/verification-guide.md
@@ -8228,7 +8232,7 @@ deployments:
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:7963b1917d91be1ee2843ed76b9360898c7276928e3c44c84f472efb4bc64b7a
+  content_hash: sha256:9807e2c290458ad1eee8cd9c0eb89a09588884c8a661157082fb379a09f2fcc3
 - kind: project-relative
   target: codex
   value: .agents/skills/agent-rules/scripts/generate-file-map.sh
@@ -8318,7 +8322,7 @@ deployments:
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:741e069a5ce9e1b198974b2be6a7c985e5e353c7f82dd579bc1608d81d6d8dd9
+  content_hash: sha256:59b7d33444d16f4a67de700f8a03249e3482b9cb4535dd40e9641a36df8d31ca
 - kind: project-relative
   target: codex
   value: .agents/skills/agent-rules/scripts/tests/test-command-allowlist.sh
@@ -8336,7 +8340,7 @@ deployments:
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:279a12c2f8cbde6f25d6cc784df5741cd024a7a40551a8207e856495d25bb8d9
+  content_hash: sha256:69a95ea5f16f0f80143ceb21f98aabddfbcb3dff0fc357fa70b110a15b6e26a7
 - kind: project-relative
   target: codex
   value: .agents/skills/agent-rules/scripts/tests/test-extract-commands-real-scripts.sh
@@ -8381,7 +8385,7 @@ deployments:
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:bdfa093710b8a01bd8b8334daf49595239d3f44a8240a56e3d732aa061b02b5c
+  content_hash: sha256:13d354841600ab35420ce207e3a7d98a465338498e7958eb3b00ae8c729b95d0
 - kind: project-relative
   target: codex
   value: .agents/skills/agent-rules/scripts/tests/test-last-verified-opt-in.sh
@@ -8444,7 +8448,7 @@ deployments:
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:a674cd20423b5eceeda4eb4c54efb47370ca64411ac9d9120597c25eb491b9b7
+  content_hash: sha256:8826fba719631cc00b8e963791631254cf93704e93c2bb7c90d3356699706d89
 - kind: project-relative
   target: codex
   value: .agents/skills/agent-rules/scripts/tests/test-untrusted-git-config.sh
@@ -8465,13 +8469,22 @@ deployments:
   content_hash: sha256:10c08cb5564735f5d0ec6b8bbbd17cd5de0b5d6fcb53853300c5d1138e929cda
 - kind: project-relative
   target: codex
+  value: .agents/skills/agent-rules/scripts/tests/test-verify-commands-path.sh
+  runtime: null
+  scope: project
+  owners:
+  - netresearch/agent-rules-skill/skills/agent-rules
+  active_owner: netresearch/agent-rules-skill/skills/agent-rules
+  content_hash: sha256:b7fbf0a275972c033d0aa813fc77f1c2da1c0104bf3d39cf915c5531a2f694f9
+- kind: project-relative
+  target: codex
   value: .agents/skills/agent-rules/scripts/validate-structure.sh
   runtime: null
   scope: project
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:ccfe7117b94f88eea867a2fd11e2bb3fa5ab8f8cc7c91bfc0f65d51f086bb3e2
+  content_hash: sha256:53ada132c45505b90eccad3cfcebe66420f2f599e9d971bf5a8c1e716357bdd8
 - kind: project-relative
   target: codex
   value: .agents/skills/agent-rules/scripts/verify-commands.sh
@@ -8480,7 +8493,7 @@ deployments:
   owners:
   - netresearch/agent-rules-skill/skills/agent-rules
   active_owner: netresearch/agent-rules-skill/skills/agent-rules
-  content_hash: sha256:55534d317d37c3a9261fea7fbcbd1406b0ef2636efaebb6e0de48c0814ed7277
+  content_hash: sha256:09973833a2a615dfdfa235eae426125ab0b86d6a288e276a200a9522b61eb6f9
 - kind: project-relative
   target: codex
   value: .agents/skills/agent-rules/scripts/verify-content.sh
@@ -10001,7 +10014,7 @@ deployments:
   owners:
   - jeffallan/claude-skills/plugin/skills/golang-pro
   active_owner: jeffallan/claude-skills/plugin/skills/golang-pro
-  content_hash: sha256:056e7141e481d24656202c80ca1c86c6f971b663d594dbfef17bb6e1faabdca2
+  content_hash: sha256:01cc3b619a7dfa55faf3e7cb8c8133560098355374e47edd645e219670512baa
 - kind: project-relative
   target: codex
   value: .agents/skills/golang-pro/references/concurrency.md
@@ -10010,7 +10023,7 @@ deployments:
   owners:
   - jeffallan/claude-skills/plugin/skills/golang-pro
   active_owner: jeffallan/claude-skills/plugin/skills/golang-pro
-  content_hash: sha256:2f19694806d4db4c94ec0a2e48734426d20834dba3da7a6ec2e5a9fc628df078
+  content_hash: sha256:bcfd97d835ff45a596a34410937c70cd58cb5444387d3bc302ec6af8966c7bc1
 - kind: project-relative
   target: codex
   value: .agents/skills/golang-pro/references/generics.md
@@ -10019,7 +10032,7 @@ deployments:
   owners:
   - jeffallan/claude-skills/plugin/skills/golang-pro
   active_owner: jeffallan/claude-skills/plugin/skills/golang-pro
-  content_hash: sha256:366d9303f68fa19258a19ed4fa9bb801dd9a01c8ee562fba440013f05957d2e2
+  content_hash: sha256:7bbb0508cd7dfb606b5dd583c0a20b805566e7767811bf48b090c035c48baa88
 - kind: project-relative
   target: codex
   value: .agents/skills/golang-pro/references/interfaces.md
@@ -10028,7 +10041,7 @@ deployments:
   owners:
   - jeffallan/claude-skills/plugin/skills/golang-pro
   active_owner: jeffallan/claude-skills/plugin/skills/golang-pro
-  content_hash: sha256:0cc55637ddfc76136631293676482c3da6416f0109ff53703ba2f0e57d8c8322
+  content_hash: sha256:5c5e0e7bbc0291298b1f264625fd25c4e31a474b66f4f66237362a0846183d09
 - kind: project-relative
   target: codex
   value: .agents/skills/golang-pro/references/project-structure.md
@@ -10037,7 +10050,7 @@ deployments:
   owners:
   - jeffallan/claude-skills/plugin/skills/golang-pro
   active_owner: jeffallan/claude-skills/plugin/skills/golang-pro
-  content_hash: sha256:dcc0e9e4a19ee769ff7dcef26ae600982206354e0edea09b266b4b3b54a75e75
+  content_hash: sha256:ac59bb81250995ab9fc4023339a8dabafd711bd2e22bb3723ffa854592a6a626
 - kind: project-relative
   target: codex
   value: .agents/skills/golang-pro/references/testing.md
@@ -10046,7 +10059,7 @@ deployments:
   owners:
   - jeffallan/claude-skills/plugin/skills/golang-pro
   active_owner: jeffallan/claude-skills/plugin/skills/golang-pro
-  content_hash: sha256:bbcddfc32d216711d5da60d437021d2c17bc417f5508b18a6bc4721325b575b8
+  content_hash: sha256:98d345afcbf3561df1f07d2ce5750a129c2343207d7cb30a722d5b9050de4eb8
 - kind: project-relative
   target: codex
   value: .agents/skills/grill-me
@@ -10451,7 +10464,7 @@ deployments:
   owners:
   - pulumi/agent-skills/pulumi/skills/pulumi-best-practices
   active_owner: pulumi/agent-skills/pulumi/skills/pulumi-best-practices
-  content_hash: sha256:701bf94433f77f7851ed979ea74700a50dc69f958a20327f13da53d6a1468765
+  content_hash: sha256:5803d929ad4a1e7c58aabb5307b6bd12849e0d7d7221364ae082bf909ebe64dd
 - kind: project-relative
   target: codex
   value: .agents/skills/pulumi-best-practices/agents/openai.yaml
@@ -10541,7 +10554,7 @@ deployments:
   owners:
   - pulumi/agent-skills/pulumi/skills/pulumi-debug-failed-operation
   active_owner: pulumi/agent-skills/pulumi/skills/pulumi-debug-failed-operation
-  content_hash: sha256:7a83abe3d985041e07ec1220c375376ebe9c6a140917a9565c38f0d9db72f034
+  content_hash: sha256:63839c9fcb03be12c05e494ae9f58a1c8bd93155135546239f71870644ad8969
 - kind: project-relative
   target: codex
   value: .agents/skills/pulumi-debug-failed-operation/agents/openai.yaml
@@ -10551,6 +10564,15 @@ deployments:
   - pulumi/agent-skills/pulumi/skills/pulumi-debug-failed-operation
   active_owner: pulumi/agent-skills/pulumi/skills/pulumi-debug-failed-operation
   content_hash: sha256:e397fc46bdd1a74e8e5dcbb2a2354d27075f4a7800a95248cb657ee1b286f30a
+- kind: project-relative
+  target: codex
+  value: .agents/skills/pulumi-debug-failed-operation/references/common-failures.md
+  runtime: null
+  scope: project
+  owners:
+  - pulumi/agent-skills/pulumi/skills/pulumi-debug-failed-operation
+  active_owner: pulumi/agent-skills/pulumi/skills/pulumi-debug-failed-operation
+  content_hash: sha256:09806b42f44a3ed9f04de40a23d535d920949313f295115c0f7128daff256566
 - kind: project-relative
   target: codex
   value: .agents/skills/pulumi-debug-failed-operation/use_cases.yaml
@@ -10631,7 +10653,7 @@ deployments:
   owners:
   - pulumi/agent-skills/pulumi/skills/pulumi-overview
   active_owner: pulumi/agent-skills/pulumi/skills/pulumi-overview
-  content_hash: sha256:273d233d7ffc3739d5c38b1d2b536bb1b57b0f706f7b7c3c763ce44a7835a905
+  content_hash: sha256:8fe072b37141592968cb1777038c7d42494cb75bd4f60ffcd3e163325b50cede
 - kind: project-relative
   target: codex
   value: .agents/skills/pulumi-overview/use_cases.yaml
@@ -11000,7 +11022,7 @@ deployments:
   owners:
   - sickn33/agentic-awesome-skills/skills/typescript-expert
   active_owner: sickn33/agentic-awesome-skills/skills/typescript-expert
-  content_hash: sha256:aae155b6b7fb86e45c6e4175d44daadc66815dd2558ef7a07971ad546dbd2b95
+  content_hash: sha256:02c7330a0ee0b41054e9ceaab221dcd9cf7f5ab47a441719fa7e201e89bb5c7a
 - kind: project-relative
   target: codex
   value: .agents/skills/typescript-expert/references/tsconfig-strict.json
@@ -11018,7 +11040,7 @@ deployments:
   owners:
   - sickn33/agentic-awesome-skills/skills/typescript-expert
   active_owner: sickn33/agentic-awesome-skills/skills/typescript-expert
-  content_hash: sha256:48e2298805f0f0f1081a2a3637470dac17714f838b6ae594a036a1c5364b6c5a
+  content_hash: sha256:02ce8ba688ea1be62afdbc0a23e607875cbce16bb7d67eb782dfeddcefaf3c13
 - kind: project-relative
   target: codex
   value: .agents/skills/typescript-expert/references/utility-types.ts

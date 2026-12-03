@@ -42,9 +42,9 @@ dependencies:
   apm:
     # jeffallan/claude-skills — language & role (skills live under plugin/skills/
     # since its v0.5.0 restructure)
-    - jeffallan/claude-skills/plugin/skills/golang-pro#d98d06edb54c25cfb94017c0ef830342a34a43ba
-    - jeffallan/claude-skills/plugin/skills/cli-developer#d98d06edb54c25cfb94017c0ef830342a34a43ba
-    - jeffallan/claude-skills/plugin/skills/devops-engineer#d98d06edb54c25cfb94017c0ef830342a34a43ba
+    - jeffallan/claude-skills/plugin/skills/golang-pro#111c923e6f2dd4ce293265af55662f1c36deb823
+    - jeffallan/claude-skills/plugin/skills/cli-developer#111c923e6f2dd4ce293265af55662f1c36deb823
+    - jeffallan/claude-skills/plugin/skills/devops-engineer#111c923e6f2dd4ce293265af55662f1c36deb823
     # rshade/agent-skills — Go tooling & repo hygiene
     - rshade/agent-skills/skills/agent-ready-go#3518bc1217d076042f8bb7fb6202597080d00325
     - rshade/agent-skills/skills/go-fix#3518bc1217d076042f8bb7fb6202597080d00325
@@ -56,23 +56,23 @@ dependencies:
     - rshade/agent-skills/skills/go-nolint-audit#3518bc1217d076042f8bb7fb6202597080d00325
     - rshade/agent-skills/skills/tech-debt#3518bc1217d076042f8bb7fb6202597080d00325
     - rshade/agent-skills/skills/security-audit#3518bc1217d076042f8bb7fb6202597080d00325
-    - jeffallan/claude-skills/plugin/skills/code-reviewer#d98d06edb54c25cfb94017c0ef830342a34a43ba
-    - jeffallan/claude-skills/plugin/skills/architecture-designer#d98d06edb54c25cfb94017c0ef830342a34a43ba
+    - jeffallan/claude-skills/plugin/skills/code-reviewer#111c923e6f2dd4ce293265af55662f1c36deb823
+    - jeffallan/claude-skills/plugin/skills/architecture-designer#111c923e6f2dd4ce293265af55662f1c36deb823
     # netresearch/agent-rules-skill — keep AGENTS.md / .claude/rules in sync
-    - netresearch/agent-rules-skill/skills/agent-rules#dee12f1dcc828d82c2427bb041f212081f065a43
+    - netresearch/agent-rules-skill/skills/agent-rules#c67089fabf79e6378abaf38d14af9e7c19f3b5c1
     # mattpocock/skills — plan stress-testing (grilling is model-invoked, grill-me is the /grill-me entry point)
-    - mattpocock/skills/skills/productivity/grilling#6f7f7831a625f040a8e06a0e7954826b87ce775a
-    - mattpocock/skills/skills/productivity/grill-me#6f7f7831a625f040a8e06a0e7954826b87ce775a
+    - mattpocock/skills/skills/productivity/grilling#793bb190af8077b579b3d0e1b6dcfc5f41c21f6f
+    - mattpocock/skills/skills/productivity/grill-me#793bb190af8077b579b3d0e1b6dcfc5f41c21f6f
     # pulumi/agent-skills — the official Pulumi skills (only the pulumi/ plugin, not
     # delegation/migration/package-maintenance)
-    - pulumi/agent-skills/pulumi/skills/package-usage#60a692fb61cd61aeb39c3488de54f065eecea591
-    - pulumi/agent-skills/pulumi/skills/provider-upgrade#60a692fb61cd61aeb39c3488de54f065eecea591
-    - pulumi/agent-skills/pulumi/skills/pulumi-automation-api#60a692fb61cd61aeb39c3488de54f065eecea591
-    - pulumi/agent-skills/pulumi/skills/pulumi-best-practices#60a692fb61cd61aeb39c3488de54f065eecea591
-    - pulumi/agent-skills/pulumi/skills/pulumi-component#60a692fb61cd61aeb39c3488de54f065eecea591
-    - pulumi/agent-skills/pulumi/skills/pulumi-debug-failed-operation#60a692fb61cd61aeb39c3488de54f065eecea591
-    - pulumi/agent-skills/pulumi/skills/pulumi-esc#60a692fb61cd61aeb39c3488de54f065eecea591
-    - pulumi/agent-skills/pulumi/skills/pulumi-overview#60a692fb61cd61aeb39c3488de54f065eecea591
+    - pulumi/agent-skills/pulumi/skills/package-usage#ed5c8c34dc0dc24dad2a82cb605641402f41b146
+    - pulumi/agent-skills/pulumi/skills/provider-upgrade#ed5c8c34dc0dc24dad2a82cb605641402f41b146
+    - pulumi/agent-skills/pulumi/skills/pulumi-automation-api#ed5c8c34dc0dc24dad2a82cb605641402f41b146
+    - pulumi/agent-skills/pulumi/skills/pulumi-best-practices#ed5c8c34dc0dc24dad2a82cb605641402f41b146
+    - pulumi/agent-skills/pulumi/skills/pulumi-component#ed5c8c34dc0dc24dad2a82cb605641402f41b146
+    - pulumi/agent-skills/pulumi/skills/pulumi-debug-failed-operation#ed5c8c34dc0dc24dad2a82cb605641402f41b146
+    - pulumi/agent-skills/pulumi/skills/pulumi-esc#ed5c8c34dc0dc24dad2a82cb605641402f41b146
+    - pulumi/agent-skills/pulumi/skills/pulumi-overview#ed5c8c34dc0dc24dad2a82cb605641402f41b146
     # antonbabenko/terraform-skill — Terraform/OpenTofu authoring, review and debugging
     - antonbabenko/terraform-skill/skills/terraform-skill#f5a195992d84c8fb075b0176d666967cd07d2081
     # antonbabenko/agent-plugins — code-intelligence, terraform-skill's recommended
@@ -80,16 +80,16 @@ dependencies:
     # skill folder: the plugin root has no apm.yml/SKILL.md of its own (just a
     # commands/ dir apm doesn't install), and newer apm CLIs reject a bare
     # plugin-root path instead of auto-descending into skills/<name> like 0.28 did.
-    - antonbabenko/agent-plugins/plugins/code-intelligence/skills/code-intelligence#56af4185464c995b9abfc6b9a486933abae30cfd
+    - antonbabenko/agent-plugins/plugins/code-intelligence/skills/code-intelligence#4bbf1e4a0811b9e2cc5dca84db16321c44d3b8ad
     # wshobson/agents — ShellCheck configuration & static-analysis workflow
     # (the shell-scripting plugin's one skill we use)
-    - wshobson/agents/plugins/shell-scripting/skills/shellcheck-configuration#c96b5f6552dba32e4492307493ee613581430715
+    - wshobson/agents/plugins/shell-scripting/skills/shellcheck-configuration#e66c24f24d475dff3d34cc3042038b4003ced44e
     # sickn33/agentic-awesome-skills — huge community skill catalog; pinning only
     # typescript-expert (deep TS/JS type-level programming, perf, monorepos)
-    - sickn33/agentic-awesome-skills/skills/typescript-expert#166f581cfdc37d94cf56efe4454fb06a5759776c
+    - sickn33/agentic-awesome-skills/skills/typescript-expert#00a4cf931d73804619de50f776cf406a85a77844
     # addyosmani/clarity — reader-facing prose: co-write, rewrite, review, lint.
     # Its SKILL.md sits at the repo root like humanizer's, but apm resolves that
-    # shape again (checked on 0.28 through 0.39), so it stays a pinned dep
+    # shape again (checked on 0.28 through 0.39.4), so it stays a pinned dep
     # rather than a vendored copy. apm deploys the whole repo, site/ and
     # samples/ included (~2.3 MB); there is no file-level prune option.
     - addyosmani/clarity#e27ceeff60368cf6966b4ea00a5b9b36418ee9a0
