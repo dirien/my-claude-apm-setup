@@ -13,13 +13,13 @@ jobs:
   verify:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       # Pinned: apm.lock.yaml is lockfile v4, and apm behaviour shifts between
       # releases. Bump together with the lockfile (regenerate it on the new apm).
       - name: Install APM
         run: |
-          curl -sSL https://aka.ms/apm-unix | sh -s -- @v0.39.0
+          curl -sSL https://aka.ms/apm-unix | sh -s -- @v0.39.4
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
 
       - name: Reproduce pinned dependencies (npm-ci equivalent)
@@ -44,7 +44,7 @@ jobs:
           apm lock export -f spdx      --timestamp "$TS" -o sbom/agents.spdx.json
 
       - name: Upload SBOM
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: agent-sbom
           path: sbom/
