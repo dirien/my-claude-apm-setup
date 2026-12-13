@@ -12,10 +12,11 @@ and `.codex/hooks.json`.
 
 ### 2. Single-source instructions → `.claude/rules/` and `AGENTS.md`
 One source under `.apm/instructions/` feeds both agents. Claude reads `.claude/rules/*.md`
-(written by `apm install`); Codex reads `AGENTS.md` (written by `apm compile`). When
-`.claude/rules/` exists, `apm compile` skips `CLAUDE.md` to avoid duplicate context; pass
-`--force-instructions` to get the single-file form. A rule scoped with `applyTo: "pkg/**/*.go"`
-is placed next to the code it governs.
+(written by `apm install`); Codex reads `AGENTS.md` (written by `apm compile`). Since apm
+0.40, `apm compile` also emits a one-line, gitignored `CLAUDE.md` that `@`-imports
+`AGENTS.md`; once it exists locally, the next `apm install` retires the global rule copies
+from `.claude/rules/` into `AGENTS.md` (CI, on a fresh checkout, never sees that state).
+A rule scoped with `applyTo: "pkg/**/*.go"` is placed next to the code it governs.
 
 ### 3. Package metadata passthrough
 `homepage`, `repository`, and `keywords` land verbatim in the `.claude-plugin/plugin.json`
