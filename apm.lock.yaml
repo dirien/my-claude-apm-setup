@@ -1,5 +1,5 @@
 lockfile_version: '4'
-generated_at: '2026-12-12T08:08:21.383051+00:00'
+generated_at: '2026-12-13T08:10:51.809689+00:00'
 apm_version: 0.40.1
 manifest_targets:
 - claude
@@ -761,8 +761,8 @@ dependencies:
 - repo_url: mattpocock/skills
   name: grill-me
   host: github.com
-  resolved_commit: 26fa27ad68141638ee4bc87a99b37dbca79a13da
-  resolved_ref: 26fa27ad68141638ee4bc87a99b37dbca79a13da
+  resolved_commit: 8497ce434abe59d36dc159ef47d46b4f84912c4f
+  resolved_ref: 8497ce434abe59d36dc159ef47d46b4f84912c4f
   version: unknown
   virtual_path: skills/productivity/grill-me
   is_virtual: true
@@ -791,8 +791,8 @@ dependencies:
 - repo_url: mattpocock/skills
   name: grilling
   host: github.com
-  resolved_commit: 26fa27ad68141638ee4bc87a99b37dbca79a13da
-  resolved_ref: 26fa27ad68141638ee4bc87a99b37dbca79a13da
+  resolved_commit: 8497ce434abe59d36dc159ef47d46b4f84912c4f
+  resolved_ref: 8497ce434abe59d36dc159ef47d46b4f84912c4f
   version: unknown
   virtual_path: skills/productivity/grilling
   is_virtual: true
@@ -2271,8 +2271,8 @@ dependencies:
 - repo_url: sickn33/agentic-awesome-skills
   name: typescript-expert
   host: github.com
-  resolved_commit: b4508e84feaae45e1acf241378f7de5905d35fbc
-  resolved_ref: b4508e84feaae45e1acf241378f7de5905d35fbc
+  resolved_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
+  resolved_ref: 8305ffe578134ffe9630bf7c366bb100742c77cc
   version: unknown
   virtual_path: skills/typescript-expert
   is_virtual: true
@@ -2294,18 +2294,18 @@ dependencies:
   - .claude/skills/typescript-expert/scripts/ts_diagnostic.py
   deployed_file_hashes:
     .agents/skills/typescript-expert/LICENSE: sha256:af98370a7edc0f00ec46979d049517833c9a7fa2ba74e3cf8cc42f7db557299d
-    .agents/skills/typescript-expert/SKILL.md: sha256:678b2c51513908133ba58a36606dc08b2c8516f3876227f44038816e8478124b
+    .agents/skills/typescript-expert/SKILL.md: sha256:f1bf1972b1999253005fabc939dd2c2af63ad5d431deb0e04813a8a002976c79
     .agents/skills/typescript-expert/references/tsconfig-strict.json: sha256:baa3936ec045998a5b751166cc118ce9e9c7877f583562e75849f0a1d8bc59ac
-    .agents/skills/typescript-expert/references/typescript-cheatsheet.md: sha256:02ce8ba688ea1be62afdbc0a23e607875cbce16bb7d67eb782dfeddcefaf3c13
+    .agents/skills/typescript-expert/references/typescript-cheatsheet.md: sha256:e72a3782f12ab78fe4738b51657f78cc3e8569f211d7c517dd4657cf941b82ba
     .agents/skills/typescript-expert/references/utility-types.ts: sha256:a96def4d1ac0e12ca093d13a2153cb198e017102d4604ba02f65773acee2a7cb
     .agents/skills/typescript-expert/scripts/ts_diagnostic.py: sha256:5dcd386432dee5c5db2e912ae196a924452e3756c249b704064e8edd786e6258
     .claude/skills/typescript-expert/LICENSE: sha256:af98370a7edc0f00ec46979d049517833c9a7fa2ba74e3cf8cc42f7db557299d
-    .claude/skills/typescript-expert/SKILL.md: sha256:678b2c51513908133ba58a36606dc08b2c8516f3876227f44038816e8478124b
+    .claude/skills/typescript-expert/SKILL.md: sha256:f1bf1972b1999253005fabc939dd2c2af63ad5d431deb0e04813a8a002976c79
     .claude/skills/typescript-expert/references/tsconfig-strict.json: sha256:baa3936ec045998a5b751166cc118ce9e9c7877f583562e75849f0a1d8bc59ac
-    .claude/skills/typescript-expert/references/typescript-cheatsheet.md: sha256:02ce8ba688ea1be62afdbc0a23e607875cbce16bb7d67eb782dfeddcefaf3c13
+    .claude/skills/typescript-expert/references/typescript-cheatsheet.md: sha256:e72a3782f12ab78fe4738b51657f78cc3e8569f211d7c517dd4657cf941b82ba
     .claude/skills/typescript-expert/references/utility-types.ts: sha256:a96def4d1ac0e12ca093d13a2153cb198e017102d4604ba02f65773acee2a7cb
     .claude/skills/typescript-expert/scripts/ts_diagnostic.py: sha256:5dcd386432dee5c5db2e912ae196a924452e3756c249b704064e8edd786e6258
-  content_hash: sha256:0f34ad38cf27b6ea4728f0235363d7a7ab851b9e5e1e811789037f692f8b2523
+  content_hash: sha256:4b5e61cc9129e2df44e92cca75ca9e287244d93471872d92ca799e9d8ad0548d
   carried_licenses:
   - path: LICENSE
     source: LICENSE
@@ -2313,8 +2313,8 @@ dependencies:
 - repo_url: wshobson/agents
   name: shellcheck-configuration
   host: github.com
-  resolved_commit: 5f9deaac0f4162d47171d2ba67981ef7ddac9252
-  resolved_ref: 5f9deaac0f4162d47171d2ba67981ef7ddac9252
+  resolved_commit: 36715e2bc3094d584612ec4cf91d290bfb526ac8
+  resolved_ref: 36715e2bc3094d584612ec4cf91d290bfb526ac8
   version: unknown
   virtual_path: plugins/shell-scripting/skills/shellcheck-configuration
   is_virtual: true
@@ -5859,7 +5859,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:9c3cf3a00c75deabc47cfcd52b56eb69b6fdc006fa778446c4de3bc37e625091
+  content_hash: sha256:c455e684fc15959b57b2148c86449507e08243e8a7c9bb46c54251aa25d970f0
 - kind: project-relative
   target: claude
   value: .claude/skills/lint-fix
@@ -6723,7 +6723,7 @@ deployments:
   owners:
   - sickn33/agentic-awesome-skills/skills/typescript-expert
   active_owner: sickn33/agentic-awesome-skills/skills/typescript-expert
-  content_hash: sha256:678b2c51513908133ba58a36606dc08b2c8516f3876227f44038816e8478124b
+  content_hash: sha256:f1bf1972b1999253005fabc939dd2c2af63ad5d431deb0e04813a8a002976c79
 - kind: project-relative
   target: claude
   value: .claude/skills/typescript-expert/references/tsconfig-strict.json
@@ -6741,7 +6741,7 @@ deployments:
   owners:
   - sickn33/agentic-awesome-skills/skills/typescript-expert
   active_owner: sickn33/agentic-awesome-skills/skills/typescript-expert
-  content_hash: sha256:02ce8ba688ea1be62afdbc0a23e607875cbce16bb7d67eb782dfeddcefaf3c13
+  content_hash: sha256:e72a3782f12ab78fe4738b51657f78cc3e8569f211d7c517dd4657cf941b82ba
 - kind: project-relative
   target: claude
   value: .claude/skills/typescript-expert/references/utility-types.ts
@@ -10224,7 +10224,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:9c3cf3a00c75deabc47cfcd52b56eb69b6fdc006fa778446c4de3bc37e625091
+  content_hash: sha256:c455e684fc15959b57b2148c86449507e08243e8a7c9bb46c54251aa25d970f0
 - kind: project-relative
   target: codex
   value: .agents/skills/lint-fix
@@ -11088,7 +11088,7 @@ deployments:
   owners:
   - sickn33/agentic-awesome-skills/skills/typescript-expert
   active_owner: sickn33/agentic-awesome-skills/skills/typescript-expert
-  content_hash: sha256:678b2c51513908133ba58a36606dc08b2c8516f3876227f44038816e8478124b
+  content_hash: sha256:f1bf1972b1999253005fabc939dd2c2af63ad5d431deb0e04813a8a002976c79
 - kind: project-relative
   target: codex
   value: .agents/skills/typescript-expert/references/tsconfig-strict.json
@@ -11106,7 +11106,7 @@ deployments:
   owners:
   - sickn33/agentic-awesome-skills/skills/typescript-expert
   active_owner: sickn33/agentic-awesome-skills/skills/typescript-expert
-  content_hash: sha256:02ce8ba688ea1be62afdbc0a23e607875cbce16bb7d67eb782dfeddcefaf3c13
+  content_hash: sha256:e72a3782f12ab78fe4738b51657f78cc3e8569f211d7c517dd4657cf941b82ba
 - kind: project-relative
   target: codex
   value: .agents/skills/typescript-expert/references/utility-types.ts
@@ -11299,7 +11299,7 @@ local_deployed_file_hashes:
   .agents/skills/commit/SKILL.md: sha256:73a5dcd522e872570e86e2c2826c91e02e05f1962504cb61a8d996c7e65bc062
   .agents/skills/docs-pr/SKILL.md: sha256:bc8fa7a2a9709405d368d47fe9891c971d94fe3ef462b5a3e4dcc323ee06cffa
   .agents/skills/humanizer/LICENSE: sha256:4ac4810254ab36d45419141aeb8e69bf50652cfafe5b2dab947d06d44e5cbf96
-  .agents/skills/humanizer/SKILL.md: sha256:9c3cf3a00c75deabc47cfcd52b56eb69b6fdc006fa778446c4de3bc37e625091
+  .agents/skills/humanizer/SKILL.md: sha256:c455e684fc15959b57b2148c86449507e08243e8a7c9bb46c54251aa25d970f0
   .agents/skills/pr/SKILL.md: sha256:3df806c42af088805e9d6497cc32a6d873472211263aa81275f0b85210e2fa61
   .agents/skills/review/SKILL.md: sha256:74a028d980567388a6f44b22df81f485a2883302cf70c26182d515b1d144585f
   .claude/agents/executor.md: sha256:c27a8869a9fea464106b5516d2849b0ed617daac3ed25db5cdee70fe41213b6c
@@ -11311,7 +11311,7 @@ local_deployed_file_hashes:
   .claude/skills/commit/SKILL.md: sha256:73a5dcd522e872570e86e2c2826c91e02e05f1962504cb61a8d996c7e65bc062
   .claude/skills/docs-pr/SKILL.md: sha256:bc8fa7a2a9709405d368d47fe9891c971d94fe3ef462b5a3e4dcc323ee06cffa
   .claude/skills/humanizer/LICENSE: sha256:4ac4810254ab36d45419141aeb8e69bf50652cfafe5b2dab947d06d44e5cbf96
-  .claude/skills/humanizer/SKILL.md: sha256:9c3cf3a00c75deabc47cfcd52b56eb69b6fdc006fa778446c4de3bc37e625091
+  .claude/skills/humanizer/SKILL.md: sha256:c455e684fc15959b57b2148c86449507e08243e8a7c9bb46c54251aa25d970f0
   .claude/skills/pr/SKILL.md: sha256:3df806c42af088805e9d6497cc32a6d873472211263aa81275f0b85210e2fa61
   .claude/skills/review/SKILL.md: sha256:74a028d980567388a6f44b22df81f485a2883302cf70c26182d515b1d144585f
   .codex/agents/executor.toml: sha256:023d0995f10b897eb2e9716b56fd3e0850d067db2852769126692b1a074769f3

@@ -61,8 +61,8 @@ dependencies:
     # netresearch/agent-rules-skill — keep AGENTS.md / .claude/rules in sync
     - netresearch/agent-rules-skill/skills/agent-rules#89bf000673ca88f86d6e91a60591cb707da203d9
     # mattpocock/skills — plan stress-testing (grilling is model-invoked, grill-me is the /grill-me entry point)
-    - mattpocock/skills/skills/productivity/grilling#26fa27ad68141638ee4bc87a99b37dbca79a13da
-    - mattpocock/skills/skills/productivity/grill-me#26fa27ad68141638ee4bc87a99b37dbca79a13da
+    - mattpocock/skills/skills/productivity/grilling#8497ce434abe59d36dc159ef47d46b4f84912c4f
+    - mattpocock/skills/skills/productivity/grill-me#8497ce434abe59d36dc159ef47d46b4f84912c4f
     # pulumi/agent-skills — the official Pulumi skills (only the pulumi/ plugin, not
     # delegation/migration/package-maintenance)
     - pulumi/agent-skills/pulumi/skills/package-usage#973a156dcf5b67e4647ddbeeb52656ab6ab73652
@@ -83,10 +83,10 @@ dependencies:
     - antonbabenko/agent-plugins/plugins/code-intelligence/skills/code-intelligence#bd9c69ef37afc82ad2360c1869d5cdf1f309ab45
     # wshobson/agents — ShellCheck configuration & static-analysis workflow
     # (the shell-scripting plugin's one skill we use)
-    - wshobson/agents/plugins/shell-scripting/skills/shellcheck-configuration#5f9deaac0f4162d47171d2ba67981ef7ddac9252
+    - wshobson/agents/plugins/shell-scripting/skills/shellcheck-configuration#36715e2bc3094d584612ec4cf91d290bfb526ac8
     # sickn33/agentic-awesome-skills — huge community skill catalog; pinning only
     # typescript-expert (deep TS/JS type-level programming, perf, monorepos)
-    - sickn33/agentic-awesome-skills/skills/typescript-expert#b4508e84feaae45e1acf241378f7de5905d35fbc
+    - sickn33/agentic-awesome-skills/skills/typescript-expert#8305ffe578134ffe9630bf7c366bb100742c77cc
     # addyosmani/clarity — reader-facing prose: co-write, rewrite, review, lint.
     # Its SKILL.md sits at the repo root like humanizer's, but apm resolves that
     # shape again (checked on 0.28 through 0.40.1), so it stays a pinned dep
