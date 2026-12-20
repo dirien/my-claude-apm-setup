@@ -19,7 +19,7 @@ jobs:
       # releases. Bump together with the lockfile (regenerate it on the new apm).
       - name: Install APM
         run: |
-          curl -sSL https://aka.ms/apm-unix | sh -s -- @v0.39.4
+          curl -sSL https://aka.ms/apm-unix | sh -s -- @v1.0.0
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
 
       - name: Reproduce pinned dependencies (npm-ci equivalent)
@@ -34,7 +34,9 @@ jobs:
       # Note: the committed AGENTS.md / .claude/rules carry an APM-version stamp, so a
       # hard drift gate is intentionally left out of CI (it would trip whenever the runner's
       # APM is newer than the one that generated them). Run `make check` locally to catch
-      # real content drift. CI enforces the version-robust gates: frozen install + audit.
+      # real content drift. CI enforces the version-robust gates: frozen install + audit —
+      # and since apm 1.0, `apm audit --ci` itself fails when the APM-owned AGENTS.md
+      # content is stale (its agents-md-current check ignores the version stamp).
 
       - name: Export agent-dependency SBOM
         run: |

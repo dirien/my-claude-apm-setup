@@ -11,11 +11,12 @@ APM writes each agent's native layout and skips the rest. `apm install` prints
 and `.codex/hooks.json`.
 
 ### 2. Single-source instructions → `.claude/rules/` and `AGENTS.md`
-One source under `.apm/instructions/` feeds both agents. Claude reads `.claude/rules/*.md`
-(written by `apm install`); Codex reads `AGENTS.md` (written by `apm compile`). When
-`.claude/rules/` exists, `apm compile` skips `CLAUDE.md` to avoid duplicate context; pass
-`--force-instructions` to get the single-file form. A rule scoped with `applyTo: "pkg/**/*.go"`
-is placed next to the code it governs.
+One source under `.apm/instructions/` feeds both agents. Codex reads `AGENTS.md` (written by
+`apm compile`). Claude reads the same `AGENTS.md` through a generated, gitignored `CLAUDE.md`
+that imports it; since apm 1.0 a global rule (no `applyTo`) lands only there, and `apm install`
+removes the old per-rule copies under `.claude/rules/`. A rule scoped with
+`applyTo: "pkg/**/*.go"` still gets its own `.claude/rules/` file, placed next to the code it
+governs.
 
 ### 3. Package metadata passthrough
 `homepage`, `repository`, and `keywords` land verbatim in the `.claude-plugin/plugin.json`
