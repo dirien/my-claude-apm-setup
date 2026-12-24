@@ -19,7 +19,7 @@ jobs:
       # releases. Bump together with the lockfile (regenerate it on the new apm).
       - name: Install APM
         run: |
-          curl -sSL https://aka.ms/apm-unix | sh -s -- @v0.39.4
+          curl -sSL https://aka.ms/apm-unix | sh -s -- @v1.0.1
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
 
       - name: Reproduce pinned dependencies (npm-ci equivalent)
