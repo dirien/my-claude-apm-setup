@@ -1,4 +1,4 @@
-# APM automation for this Claude Code + Codex setup. Verified on apm 0.22.0. Targets: claude, codex.
+# APM automation for this Claude Code + Codex setup. Verified on apm 1.0.1. Targets: claude, codex.
 # CI (.github/workflows/apm.yml) runs the frozen install + audit + validate + SBOM gates;
 # `check` (the drift gate), `install`, `sync`, and `bundle` are for local use.
 
