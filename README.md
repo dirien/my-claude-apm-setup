@@ -8,7 +8,7 @@ It is self-contained. The guardrails are plain shell scripts under `scripts/`, s
 
 ## What's in here
 
-- 32 skills pulled from git and pinned to a commit (Go, CLI, DevOps, linting, repo hygiene, code review, security, plan grilling, prose humanizing, clarity and AI-slop checks, the official Pulumi skills, Terraform/OpenTofu, LSP-first code intelligence, TypeScript).
+- 33 skills pulled from git and pinned to a commit (Go, CLI, DevOps, linting, repo hygiene, code review, security, plan grilling, prose humanizing, clarity and AI-slop checks, the official Pulumi skills, Terraform/OpenTofu, LSP-first code intelligence, TypeScript).
 - Four local skills (`commit`, `docs-pr`, `pr`, `review`) and three subagents (`executor`, `librarian`, `reviewer`) under `.apm/`.
 - One MCP server: Pulumi's hosted server.
 - Four LSP servers (gopls, typescript, pyright, csharp), deployed as the `apm-lsp` plugin apm 0.29.1+ emits.
@@ -19,7 +19,7 @@ It is self-contained. The guardrails are plain shell scripts under `scripts/`, s
 
 ## Requirements
 
-- [APM](https://microsoft.github.io/apm/) 0.37 or newer (`apm.lock.yaml` is lockfile v4, which older apm refuses; CI pins 0.39.4): `curl -sSL https://aka.ms/apm-unix | sh` or `brew install microsoft/apm/apm`
+- [APM](https://microsoft.github.io/apm/) 0.37 or newer (`apm.lock.yaml` is lockfile v4, which older apm refuses; CI pins 1.0.2): `curl -sSL https://aka.ms/apm-unix | sh` or `brew install microsoft/apm/apm`
 - `sh`, `python3`, and `grep` for the guardrail hooks (already on any dev box)
 - The LSP binaries you want (`gopls`, `typescript-language-server`, `pyright`, `csharp-ls`) — APM writes the config but does not install them
 - Optional formatters the post-edit hook uses when present: `gofmt`, `prettier`, `ruff`
@@ -59,7 +59,7 @@ apm install            # writes apm.lock.yaml + materializes .claude/
 apm install --frozen   # reproducible install from the lock (use this in CI)
 ```
 
-That single dependency materializes 35 skills into `.claude/skills/`, the three subagents into `.claude/agents/`, the instructions into `.claude/rules/`, the guardrail hooks into `.claude/apm-hooks.json` + `.claude/settings.json`, the MCP server into `.mcp.json`, and the LSP servers into the `apm-lsp` plugin under `.claude/skills/`.
+That single dependency materializes 37 skills into `.claude/skills/`, the three subagents into `.claude/agents/`, the instructions into `.claude/rules/`, the guardrail hooks into `.claude/apm-hooks.json` + `.claude/settings.json`, the MCP server into `.mcp.json`, and the LSP servers into the `apm-lsp` plugin under `.claude/skills/`.
 
 Notes:
 
@@ -73,10 +73,10 @@ There is one source of truth for project rules: the files under `.apm/instructio
 
 | Agent | Where the rules land | Command |
 | --- | --- | --- |
-| Claude Code | `.claude/rules/*.md` | `apm install` |
+| Claude Code | generated `CLAUDE.md` (`@AGENTS.md` import) plus `.claude/rules/*.md` for `applyTo`-scoped rules | `apm install` |
 | Codex | `AGENTS.md` (and `pkg/**/AGENTS.md` where the `applyTo` glob matches) | `apm compile -t claude,codex` |
 
-When `.claude/rules/` already exists, `apm compile` skips `CLAUDE.md` on purpose so Claude does not read the same rules twice. Pass `--force-instructions` if you want a classic single-file `CLAUDE.md` instead. A rule scoped with `applyTo: "pkg/**/*.go"` is placed next to the code it governs, so an agent working in a subtree loads only what applies there.
+Since apm 1.0, global rules (no `applyTo`) live only in `AGENTS.md`, which the generated `CLAUDE.md` imports, so Claude does not read the same rules twice. A rule scoped with `applyTo: "pkg/**/*.go"` is placed next to the code it governs (`.claude/rules/pkg-go.md`), so an agent working in a subtree loads only what applies there.
 
 Edit an instruction file, run `make sync`, commit.
 
@@ -184,11 +184,11 @@ make sbom        # CycloneDX + SPDX SBOM of the agent dependencies, offline and 
 make bundle      # offline release zip so others skip cloning the skill repos
 ```
 
-The GitHub Actions workflow in `.github/workflows/apm.yml` runs the install, audit, validate, and SBOM steps on every push, on a pinned apm (0.39.4) so the lockfile and the CLI that reads it move together.
+The GitHub Actions workflow in `.github/workflows/apm.yml` runs the install, audit, validate, and SBOM steps on every push, on a pinned apm (1.0.2) so the lockfile and the CLI that reads it move together.
 
 ## What's mine and what's borrowed
 
-The four workflow skills, the vendored `humanizer` skill (copied from `blader/humanizer@a32f244`, upstream v4.0.0 — its skill sits at the repo root, a shape apm 0.27 stopped resolving as a dependency; 0.28 through 0.39.4 resolve it again, so the copy is a candidate for re-pinning), three agents, two guardrail hooks, the rtk hook and its installer, and the instruction files under `.apm/` live in this repo. rtk itself is upstream — this repo only pins and wires it. The 32 skills under `dependencies` come from `jeffallan/claude-skills`, `rshade/agent-skills`, `netresearch/agent-rules-skill`, `mattpocock/skills`, `wshobson/agents` (the `shellcheck-configuration` skill of its `shell-scripting` plugin), `pulumi/agent-skills` (the eight skills of its `pulumi/` plugin), `antonbabenko/terraform-skill` plus its recommended companion plugin `antonbabenko/agent-plugins/plugins/code-intelligence`, `sickn33/agentic-awesome-skills` (just its `typescript-expert` skill), `addyosmani/clarity`, and `FeedHive/ai-slop-detector`; `apm.lock.yaml` pins each to a commit and `apm install --frozen` reproduces them.
+The four workflow skills, three agents, two guardrail hooks, the rtk hook and its installer, and the instruction files under `.apm/` live in this repo. rtk itself is upstream — this repo only pins and wires it. The 33 skills under `dependencies` come from `jeffallan/claude-skills`, `rshade/agent-skills`, `netresearch/agent-rules-skill`, `mattpocock/skills`, `wshobson/agents` (the `shellcheck-configuration` skill of its `shell-scripting` plugin), `pulumi/agent-skills` (the eight skills of its `pulumi/` plugin), `antonbabenko/terraform-skill` plus its recommended companion plugin `antonbabenko/agent-plugins/plugins/code-intelligence`, `sickn33/agentic-awesome-skills` (just its `typescript-expert` skill), `blader/humanizer` (vendored as a copy while its skill sat at the repo root; its v5 restructure added a standard `skills/humanizer` folder, so it is a pinned dep again), `addyosmani/clarity`, and `FeedHive/ai-slop-detector`; `apm.lock.yaml` pins each to a commit and `apm install --frozen` reproduces them.
 
 ## Reading
 
